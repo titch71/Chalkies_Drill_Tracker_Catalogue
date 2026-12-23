@@ -1,0 +1,779 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "exportedAt": "2026-12-23T23:00:01.706Z",
+  "engines": [
+    {
+      "id": "rules-custom-1798066337124-0",
+      "name": "Progressive Mop-Up",
+      "description": "Progressive rack scoring with blocker and final-level control.",
+      "rules": {
+        "enabled": true,
+        "tableSyncMode": "diagram",
+        "respotMode": "original-slot",
+        "initialBallInHand": false,
+        "allowNegativeScore": false,
+        "startingLives": 0,
+        "endConditions": {
+          "clearAllBalls": false,
+          "targetPoints": null,
+          "maxAttempts": null,
+          "allowManualFinish": true
+        },
+        "progressiveRack": {
+          "enabled": true,
+          "repeatFinalLevel": true,
+          "totalRounds": 3,
+          "levels": [
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 81.45,
+                  "y": 26.24
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 81.45,
+                  "y": 21.28
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-10",
+                  "number": 10,
+                  "x": 81.45,
+                  "y": 21.28
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 81.45,
+                  "y": 28.72
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-10",
+                  "number": 10,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 81.45,
+                  "y": 21.28
+                },
+                {
+                  "id": "mop-11",
+                  "number": 11,
+                  "x": 81.45,
+                  "y": 28.72
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 83.6,
+                  "y": 25
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-10",
+                  "number": 10,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-11",
+                  "number": 11,
+                  "x": 81.45,
+                  "y": 21.28
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 81.45,
+                  "y": 28.72
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 83.6,
+                  "y": 25
+                },
+                {
+                  "id": "mop-12",
+                  "number": 12,
+                  "x": 83.6,
+                  "y": 22.52
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-10",
+                  "number": 10,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-11",
+                  "number": 11,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 21.28
+                },
+                {
+                  "id": "mop-12",
+                  "number": 12,
+                  "x": 81.45,
+                  "y": 28.72
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 83.6,
+                  "y": 25
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 83.6,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-13",
+                  "number": 13,
+                  "x": 83.6,
+                  "y": 27.48
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-10",
+                  "number": 10,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-11",
+                  "number": 11,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 21.28
+                },
+                {
+                  "id": "mop-12",
+                  "number": 12,
+                  "x": 81.45,
+                  "y": 28.72
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 83.6,
+                  "y": 25
+                },
+                {
+                  "id": "mop-13",
+                  "number": 13,
+                  "x": 83.6,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 83.6,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-14",
+                  "number": 14,
+                  "x": 83.6,
+                  "y": 20.04
+                }
+              ]
+            },
+            {
+              "balls": [
+                {
+                  "id": "mop-cue",
+                  "number": 0,
+                  "x": 21,
+                  "y": 25
+                },
+                {
+                  "id": "mop-black",
+                  "number": 8,
+                  "x": 79.3,
+                  "y": 25
+                },
+                {
+                  "id": "mop-1",
+                  "number": 1,
+                  "x": 75,
+                  "y": 25
+                },
+                {
+                  "id": "mop-9",
+                  "number": 9,
+                  "x": 77.15,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-2",
+                  "number": 2,
+                  "x": 77.15,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-10",
+                  "number": 10,
+                  "x": 79.3,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-3",
+                  "number": 3,
+                  "x": 79.3,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-11",
+                  "number": 11,
+                  "x": 81.45,
+                  "y": 23.76
+                },
+                {
+                  "id": "mop-4",
+                  "number": 4,
+                  "x": 81.45,
+                  "y": 26.24
+                },
+                {
+                  "id": "mop-12",
+                  "number": 12,
+                  "x": 81.45,
+                  "y": 21.28
+                },
+                {
+                  "id": "mop-5",
+                  "number": 5,
+                  "x": 81.45,
+                  "y": 28.72
+                },
+                {
+                  "id": "mop-13",
+                  "number": 13,
+                  "x": 83.6,
+                  "y": 25
+                },
+                {
+                  "id": "mop-6",
+                  "number": 6,
+                  "x": 83.6,
+                  "y": 22.52
+                },
+                {
+                  "id": "mop-14",
+                  "number": 14,
+                  "x": 83.6,
+                  "y": 27.48
+                },
+                {
+                  "id": "mop-7",
+                  "number": 7,
+                  "x": 83.6,
+                  "y": 20.04
+                },
+                {
+                  "id": "mop-15",
+                  "number": 15,
+                  "x": 83.6,
+                  "y": 29.96
+                }
+              ]
+            }
+          ],
+          "colorSwap": {
+            "baseColor": "red",
+            "otherColorRole": "blockers"
+          }
+        },
+        "buttons": [
+          {
+            "id": "btn-mop-target",
+            "label": "Pot Red",
+            "tone": "crimson",
+            "shortcut": "1",
+            "requiresColorOnTable": "red",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-mop-target",
+                "conditions": [
+                  {
+                    "id": "c-mop-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-mop-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-mop-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-mop-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-mop-black",
+            "label": "Pot Black (Next Level)",
+            "tone": "emerald",
+            "shortcut": "2",
+            "requiresColorOnTable": "black",
+            "requiresNoColorOnTable": "red",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-mop-black",
+                "conditions": [
+                  {
+                    "id": "c-mop-blk",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-mop-blk-pot",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "a-mop-blk-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-mop-blk-stk",
+                    "type": "increment-streak"
+                  },
+                  {
+                    "id": "a-mop-adv",
+                    "type": "advance-rack-level"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-mop-miss",
+            "label": "Miss / End Round",
+            "tone": "slate",
+            "shortcut": "3",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "rules": [
+              {
+                "id": "r-mop-miss",
+                "conditions": [
+                  {
+                    "id": "c-mop-miss",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-mop-rst",
+                    "type": "reset-streak"
+                  },
+                  {
+                    "id": "a-mop-end",
+                    "type": "end-round"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "isCustom": true,
+      "createdAt": "2026-12-23T22:52:17.124Z"
+    }
+  ]
+}
