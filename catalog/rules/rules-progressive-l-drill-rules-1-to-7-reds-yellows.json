@@ -1,0 +1,275 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "exportedAt": "2026-12-23T22:57:19.942Z",
+  "engines": [
+    {
+      "id": "rules-custom-1798063400061-0",
+      "name": "Progressive L Drill Rules (1-to-7 Reds & Yellows)",
+      "description": "Awards 1 point per pot while removing balls in order around the L (reds, corner black, then yellows). Clearing Levels 1–6 advances to the next level; clearing Level 7 or any Miss ends the drill.",
+      "rules": {
+        "enabled": true,
+        "tableSyncMode": "diagram",
+        "respotMode": "original-slot",
+        "initialBallInHand": true,
+        "allowNegativeScore": false,
+        "startingLives": 0,
+        "endConditions": {
+          "clearAllBalls": false,
+          "targetPoints": 63,
+          "maxAttempts": null,
+          "allowManualFinish": true
+        },
+        "buttons": [
+          {
+            "id": "btn-l-drill-pot",
+            "label": "Pot",
+            "tone": "emerald",
+            "shortcut": "1",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "rule-pot-red",
+                "conditions": [
+                  {
+                    "id": "cond-red-rem",
+                    "type": "color-remaining",
+                    "color": "red"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "act-pot-red",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "act-score-red",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "act-streak-red",
+                    "type": "increment-streak"
+                  }
+                ]
+              },
+              {
+                "id": "rule-pot-black",
+                "conditions": [
+                  {
+                    "id": "cond-no-red-1",
+                    "type": "no-color-remaining",
+                    "color": "red"
+                  },
+                  {
+                    "id": "cond-black-rem",
+                    "type": "color-remaining",
+                    "color": "black"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "act-pot-black",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "act-score-black",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "act-streak-black",
+                    "type": "increment-streak"
+                  }
+                ]
+              },
+              {
+                "id": "rule-pot-yellow-mid",
+                "conditions": [
+                  {
+                    "id": "cond-no-red-2",
+                    "type": "no-color-remaining",
+                    "color": "red"
+                  },
+                  {
+                    "id": "cond-no-black-2",
+                    "type": "no-color-remaining",
+                    "color": "black"
+                  },
+                  {
+                    "id": "cond-yellow-rem-2",
+                    "type": "color-remaining",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "cond-balls-rem-2plus",
+                    "type": "balls-remaining",
+                    "comparison": "at-least",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "act-pot-yellow-mid",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "act-score-yellow-mid",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "act-streak-yellow-mid",
+                    "type": "increment-streak"
+                  }
+                ]
+              },
+              {
+                "id": "rule-pot-yellow-advance",
+                "conditions": [
+                  {
+                    "id": "cond-no-red-3",
+                    "type": "no-color-remaining",
+                    "color": "red"
+                  },
+                  {
+                    "id": "cond-no-black-3",
+                    "type": "no-color-remaining",
+                    "color": "black"
+                  },
+                  {
+                    "id": "cond-yellow-rem-3",
+                    "type": "color-remaining",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "cond-balls-rem-1-adv",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 1
+                  },
+                  {
+                    "id": "cond-rack-lvl-1-to-6",
+                    "type": "rack-level",
+                    "comparison": "at-most",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "act-pot-yellow-adv",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "act-score-yellow-adv",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "act-streak-yellow-adv",
+                    "type": "increment-streak"
+                  },
+                  {
+                    "id": "act-advance-rack",
+                    "type": "advance-rack-level"
+                  }
+                ]
+              },
+              {
+                "id": "rule-pot-yellow-finish",
+                "conditions": [
+                  {
+                    "id": "cond-no-red-4",
+                    "type": "no-color-remaining",
+                    "color": "red"
+                  },
+                  {
+                    "id": "cond-no-black-4",
+                    "type": "no-color-remaining",
+                    "color": "black"
+                  },
+                  {
+                    "id": "cond-yellow-rem-4",
+                    "type": "color-remaining",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "cond-balls-rem-1-fin",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 1
+                  },
+                  {
+                    "id": "cond-rack-lvl-7plus",
+                    "type": "rack-level",
+                    "comparison": "at-least",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "act-pot-yellow-fin",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "act-score-yellow-fin",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "act-streak-yellow-fin",
+                    "type": "increment-streak"
+                  },
+                  {
+                    "id": "act-end-round",
+                    "type": "end-round"
+                  }
+                ]
+              }
+            ],
+            "canPotFinalBall": true
+          },
+          {
+            "id": "btn-l-drill-miss",
+            "label": "Miss",
+            "tone": "crimson",
+            "shortcut": "2",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "rules": [
+              {
+                "id": "rule-miss-end-drill",
+                "conditions": [
+                  {
+                    "id": "cond-miss-always",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "act-miss-reset-streak",
+                    "type": "reset-streak"
+                  },
+                  {
+                    "id": "act-miss-end-round",
+                    "type": "end-round"
+                  }
+                ]
+              }
+            ],
+            "canPotFinalBall": false
+          }
+        ],
+        "finalBallMode": "none"
+      },
+      "isCustom": true,
+      "createdAt": "2026-12-23T22:03:20.061Z"
+    }
+  ]
+}
