@@ -1,0 +1,780 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T22:24:25.383Z",
+  "drills": [
+    {
+      "id": "custom-1798064101663-0",
+      "name": "Progressive L Drill (1-to-7 Reds & Yellows)",
+      "category": "Cue Ball Control",
+      "difficulty": "Intermediate",
+      "scoringMode": "ladder",
+      "targetAttempts": 63,
+      "parSuccessRate": 75,
+      "description": "7-level progressive L-shape cue-ball control drill. Start at Level 1 with 1 red, the black 8-ball at the corner turn, and 1 yellow anchored near the bottom-right corner pocket, potting every ball in order into the bottom-right pocket for 1 point each. Clearing each level advances to the next level and expands the L inward by 1 red and 1 yellow up to Level 7 (7 reds, the black, and 7 yellows — 63 total points). Any miss ends the drill.",
+      "coachingTips": [
+        "Start with the cue ball outside the L in front of the bottom-most red to create a gentle cut angle into the bottom-right corner pocket.",
+        "Pot the active reds in order from the bottom up to the corner black, then work along the active yellows toward the top cushion.",
+        "Use soft pace, stun, and light outside side to hold position on the outside of the L without touching remaining balls.",
+        "Clearing each level automatically advances to the next level with one extra red and yellow; any miss ends the drill."
+      ],
+      "balls": [
+        {
+          "id": "lvl1-cue",
+          "number": 0,
+          "x": 67.9,
+          "y": 40.2
+        },
+        {
+          "id": "lvl1-red-1",
+          "number": 1,
+          "x": 83.9,
+          "y": 40.2
+        },
+        {
+          "id": "lvl1-black-8",
+          "number": 8,
+          "x": 83.9,
+          "y": 33.9
+        },
+        {
+          "id": "lvl1-yellow-1",
+          "number": 9,
+          "x": 90.2,
+          "y": 33.9
+        }
+      ],
+      "ghostBalls": [],
+      "zones": [],
+      "paths": [],
+      "english": {
+        "x": 0,
+        "y": 0,
+        "speed": 2
+      },
+      "modules": {
+        "scoring": {
+          "mode": "standard",
+          "potPoints": 1,
+          "zoneBonusPoints": 0,
+          "missPenalty": 0,
+          "targetPoints": 63,
+          "startingLives": 3
+        },
+        "progression": {
+          "enabled": false,
+          "advanceBy": "streak",
+          "threshold": 3,
+          "resetOnMiss": false,
+          "levels": [
+            {
+              "id": "lvl-1",
+              "name": "Level 1 · 1 Red, Black & 1 Yellow (3 Balls)",
+              "targetReps": 3,
+              "zoneScale": 1,
+              "cueNote": "Clear 1 red up to the corner black, then 1 yellow into the bottom-right pocket."
+            },
+            {
+              "id": "lvl-2",
+              "name": "Level 2 · 2 Reds, Black & 2 Yellows (5 Balls)",
+              "targetReps": 5,
+              "zoneScale": 1,
+              "cueNote": "Clear 2 reds up to the corner black, then 2 yellows into the bottom-right pocket."
+            },
+            {
+              "id": "lvl-3",
+              "name": "Level 3 · 3 Reds, Black & 3 Yellows (7 Balls)",
+              "targetReps": 7,
+              "zoneScale": 1,
+              "cueNote": "Clear 3 reds up to the corner black, then 3 yellows into the bottom-right pocket."
+            },
+            {
+              "id": "lvl-4",
+              "name": "Level 4 · 4 Reds, Black & 4 Yellows (9 Balls)",
+              "targetReps": 9,
+              "zoneScale": 1,
+              "cueNote": "Clear 4 reds up to the corner black, then 4 yellows into the bottom-right pocket."
+            },
+            {
+              "id": "lvl-5",
+              "name": "Level 5 · 5 Reds, Black & 5 Yellows (11 Balls)",
+              "targetReps": 11,
+              "zoneScale": 1,
+              "cueNote": "Clear 5 reds up to the corner black, then 5 yellows into the bottom-right pocket."
+            },
+            {
+              "id": "lvl-6",
+              "name": "Level 6 · 6 Reds, Black & 6 Yellows (13 Balls)",
+              "targetReps": 13,
+              "zoneScale": 1,
+              "cueNote": "Clear 6 reds up to the corner black, then 6 yellows into the bottom-right pocket."
+            },
+            {
+              "id": "lvl-7",
+              "name": "Level 7 · 7 Reds, Black & 7 Yellows (15 Balls)",
+              "targetReps": 15,
+              "zoneScale": 1,
+              "cueNote": "Clear 7 reds up to the corner black, then 7 yellows into the bottom-right pocket."
+            }
+          ]
+        },
+        "repSchedule": {
+          "enabled": false,
+          "repsPerSet": 3,
+          "totalSets": 7,
+          "mirrorAlternateSets": false
+        },
+        "constraints": {
+          "placementRule": "ball-in-hand",
+          "shotClockSeconds": 0
+        },
+        "customRules": {
+          "enabled": true,
+          "tableSyncMode": "diagram",
+          "respotMode": "original-slot",
+          "initialBallInHand": true,
+          "allowNegativeScore": false,
+          "startingLives": 0,
+          "endConditions": {
+            "clearAllBalls": false,
+            "targetPoints": null,
+            "maxAttempts": null,
+            "allowManualFinish": true
+          },
+          "progressiveRack": {
+            "enabled": true,
+            "repeatFinalLevel": false,
+            "totalRounds": 1,
+            "levels": [
+              {
+                "balls": [
+                  {
+                    "id": "lvl1-cue",
+                    "number": 0,
+                    "x": 67.9,
+                    "y": 40.2
+                  },
+                  {
+                    "id": "lvl1-red-1",
+                    "number": 1,
+                    "x": 83.9,
+                    "y": 40.2
+                  },
+                  {
+                    "id": "lvl1-black-8",
+                    "number": 8,
+                    "x": 83.9,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl1-yellow-1",
+                    "number": 9,
+                    "x": 90.2,
+                    "y": 33.9
+                  }
+                ]
+              },
+              {
+                "balls": [
+                  {
+                    "id": "lvl2-cue",
+                    "number": 0,
+                    "x": 67.9,
+                    "y": 42.3
+                  },
+                  {
+                    "id": "lvl2-red-1",
+                    "number": 1,
+                    "x": 83.9,
+                    "y": 42.3
+                  },
+                  {
+                    "id": "lvl2-red-2",
+                    "number": 2,
+                    "x": 83.9,
+                    "y": 38.1
+                  },
+                  {
+                    "id": "lvl2-black-8",
+                    "number": 8,
+                    "x": 83.9,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl2-yellow-1",
+                    "number": 9,
+                    "x": 88.1,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl2-yellow-2",
+                    "number": 10,
+                    "x": 92.3,
+                    "y": 33.9
+                  }
+                ]
+              },
+              {
+                "balls": [
+                  {
+                    "id": "lvl3-cue",
+                    "number": 0,
+                    "x": 67.9,
+                    "y": 43.35
+                  },
+                  {
+                    "id": "lvl3-red-1",
+                    "number": 1,
+                    "x": 83.9,
+                    "y": 43.35
+                  },
+                  {
+                    "id": "lvl3-red-2",
+                    "number": 2,
+                    "x": 83.9,
+                    "y": 40.2
+                  },
+                  {
+                    "id": "lvl3-red-3",
+                    "number": 3,
+                    "x": 83.9,
+                    "y": 37.05
+                  },
+                  {
+                    "id": "lvl3-black-8",
+                    "number": 8,
+                    "x": 83.9,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl3-yellow-1",
+                    "number": 9,
+                    "x": 87.05,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl3-yellow-2",
+                    "number": 10,
+                    "x": 90.2,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl3-yellow-3",
+                    "number": 11,
+                    "x": 93.35,
+                    "y": 33.9
+                  }
+                ]
+              },
+              {
+                "balls": [
+                  {
+                    "id": "lvl4-cue",
+                    "number": 0,
+                    "x": 63.7,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl4-red-1",
+                    "number": 1,
+                    "x": 79.7,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl4-red-2",
+                    "number": 2,
+                    "x": 79.7,
+                    "y": 42.3
+                  },
+                  {
+                    "id": "lvl4-red-3",
+                    "number": 3,
+                    "x": 79.7,
+                    "y": 38.1
+                  },
+                  {
+                    "id": "lvl4-red-4",
+                    "number": 4,
+                    "x": 79.7,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl4-black-8",
+                    "number": 8,
+                    "x": 79.7,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl4-yellow-1",
+                    "number": 9,
+                    "x": 83.9,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl4-yellow-2",
+                    "number": 10,
+                    "x": 88.1,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl4-yellow-3",
+                    "number": 11,
+                    "x": 92.3,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl4-yellow-4",
+                    "number": 12,
+                    "x": 96.5,
+                    "y": 29.7
+                  }
+                ]
+              },
+              {
+                "balls": [
+                  {
+                    "id": "lvl5-cue",
+                    "number": 0,
+                    "x": 59.5,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl5-red-1",
+                    "number": 1,
+                    "x": 75.5,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl5-red-2",
+                    "number": 2,
+                    "x": 75.5,
+                    "y": 42.3
+                  },
+                  {
+                    "id": "lvl5-red-3",
+                    "number": 3,
+                    "x": 75.5,
+                    "y": 38.1
+                  },
+                  {
+                    "id": "lvl5-red-4",
+                    "number": 4,
+                    "x": 75.5,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl5-red-5",
+                    "number": 5,
+                    "x": 75.5,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl5-black-8",
+                    "number": 8,
+                    "x": 75.5,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl5-yellow-1",
+                    "number": 9,
+                    "x": 79.7,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl5-yellow-2",
+                    "number": 10,
+                    "x": 83.9,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl5-yellow-3",
+                    "number": 11,
+                    "x": 88.1,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl5-yellow-4",
+                    "number": 12,
+                    "x": 92.3,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl5-yellow-5",
+                    "number": 13,
+                    "x": 96.5,
+                    "y": 25.5
+                  }
+                ]
+              },
+              {
+                "balls": [
+                  {
+                    "id": "lvl6-cue",
+                    "number": 0,
+                    "x": 55.3,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl6-red-1",
+                    "number": 1,
+                    "x": 71.3,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl6-red-2",
+                    "number": 2,
+                    "x": 71.3,
+                    "y": 42.3
+                  },
+                  {
+                    "id": "lvl6-red-3",
+                    "number": 3,
+                    "x": 71.3,
+                    "y": 38.1
+                  },
+                  {
+                    "id": "lvl6-red-4",
+                    "number": 4,
+                    "x": 71.3,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl6-red-5",
+                    "number": 5,
+                    "x": 71.3,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl6-red-6",
+                    "number": 6,
+                    "x": 71.3,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl6-black-8",
+                    "number": 8,
+                    "x": 71.3,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl6-yellow-1",
+                    "number": 9,
+                    "x": 75.5,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl6-yellow-2",
+                    "number": 10,
+                    "x": 79.7,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl6-yellow-3",
+                    "number": 11,
+                    "x": 83.9,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl6-yellow-4",
+                    "number": 12,
+                    "x": 88.1,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl6-yellow-5",
+                    "number": 13,
+                    "x": 92.3,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl6-yellow-6",
+                    "number": 14,
+                    "x": 96.5,
+                    "y": 21.3
+                  }
+                ]
+              },
+              {
+                "balls": [
+                  {
+                    "id": "lvl7-cue",
+                    "number": 0,
+                    "x": 51.1,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl7-red-1",
+                    "number": 1,
+                    "x": 67.1,
+                    "y": 46.5
+                  },
+                  {
+                    "id": "lvl7-red-2",
+                    "number": 2,
+                    "x": 67.1,
+                    "y": 42.3
+                  },
+                  {
+                    "id": "lvl7-red-3",
+                    "number": 3,
+                    "x": 67.1,
+                    "y": 38.1
+                  },
+                  {
+                    "id": "lvl7-red-4",
+                    "number": 4,
+                    "x": 67.1,
+                    "y": 33.9
+                  },
+                  {
+                    "id": "lvl7-red-5",
+                    "number": 5,
+                    "x": 67.1,
+                    "y": 29.7
+                  },
+                  {
+                    "id": "lvl7-red-6",
+                    "number": 6,
+                    "x": 67.1,
+                    "y": 25.5
+                  },
+                  {
+                    "id": "lvl7-red-7",
+                    "number": 7,
+                    "x": 67.1,
+                    "y": 21.3
+                  },
+                  {
+                    "id": "lvl7-black-8",
+                    "number": 8,
+                    "x": 67.1,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-1",
+                    "number": 9,
+                    "x": 71.3,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-2",
+                    "number": 10,
+                    "x": 75.5,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-3",
+                    "number": 11,
+                    "x": 79.7,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-4",
+                    "number": 12,
+                    "x": 83.9,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-5",
+                    "number": 13,
+                    "x": 88.1,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-6",
+                    "number": 14,
+                    "x": 92.3,
+                    "y": 17.1
+                  },
+                  {
+                    "id": "lvl7-yellow-7",
+                    "number": 15,
+                    "x": 96.5,
+                    "y": 17.1
+                  }
+                ]
+              }
+            ]
+          },
+          "buttons": [
+            {
+              "id": "btn-l-drill-pot",
+              "label": "Pot",
+              "tone": "emerald",
+              "shortcut": "1",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "rule-pot-red",
+                  "conditions": [
+                    {
+                      "id": "cond-red-rem",
+                      "type": "color-remaining",
+                      "color": "red"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "act-pot-red",
+                      "type": "pot-color",
+                      "color": "red"
+                    },
+                    {
+                      "id": "act-score-red",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "act-streak-red",
+                      "type": "increment-streak"
+                    }
+                  ]
+                },
+                {
+                  "id": "rule-pot-black",
+                  "conditions": [
+                    {
+                      "id": "cond-no-red-1",
+                      "type": "no-color-remaining",
+                      "color": "red"
+                    },
+                    {
+                      "id": "cond-black-rem",
+                      "type": "color-remaining",
+                      "color": "black"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "act-pot-black",
+                      "type": "pot-color",
+                      "color": "black"
+                    },
+                    {
+                      "id": "act-score-black",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "act-streak-black",
+                      "type": "increment-streak"
+                    }
+                  ]
+                },
+                {
+                  "id": "rule-pot-yellow",
+                  "conditions": [
+                    {
+                      "id": "cond-no-red-2",
+                      "type": "no-color-remaining",
+                      "color": "red"
+                    },
+                    {
+                      "id": "cond-no-black-2",
+                      "type": "no-color-remaining",
+                      "color": "black"
+                    },
+                    {
+                      "id": "cond-yellow-rem-2",
+                      "type": "color-remaining",
+                      "color": "yellow"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "act-pot-yellow",
+                      "type": "pot-color",
+                      "color": "yellow"
+                    },
+                    {
+                      "id": "act-score-yellow",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "act-streak-yellow",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ],
+              "canPotFinalBall": true
+            },
+            {
+              "id": "btn-l-drill-miss",
+              "label": "Miss",
+              "tone": "crimson",
+              "shortcut": "2",
+              "countsAsAttempt": true,
+              "countsAsMade": false,
+              "rules": [
+                {
+                  "id": "rule-miss-end-drill",
+                  "conditions": [
+                    {
+                      "id": "cond-miss-always",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "act-miss-reset-streak",
+                      "type": "reset-streak"
+                    },
+                    {
+                      "id": "act-miss-end-round",
+                      "type": "end-round"
+                    }
+                  ]
+                }
+              ],
+              "canPotFinalBall": false
+            }
+          ],
+          "finalBallMode": "advance-rack-level"
+        },
+        "rounds": {
+          "scheduled": 1
+        },
+        "phases": {
+          "enabled": false,
+          "phase1Attempts": 15,
+          "targetPots": 15
+        },
+        "metrics": {
+          "primary": "phase1Score",
+          "secondary": [
+            "totalShotsToClear",
+            "phase2Shots"
+          ],
+          "tracked": [
+            "phase1Score",
+            "totalShotsToClear",
+            "phase2Shots"
+          ],
+          "definitions": {
+            "phase1Score": {
+              "label": "Phase 1 score",
+              "direction": "higher",
+              "scope": "round-1"
+            },
+            "totalShotsToClear": {
+              "label": "Total shots to clear",
+              "direction": "lower",
+              "scope": "any-round"
+            },
+            "phase2Shots": {
+              "label": "Phase 2 shots",
+              "direction": "lower",
+              "scope": "any-round"
+            }
+          }
+        }
+      },
+      "isCustom": true,
+      "enabled": true,
+      "createdAt": "2026-12-23T22:15:01.663Z"
+    }
+  ]
+}
