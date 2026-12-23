@@ -1,0 +1,261 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-mop-up",
+      "name": "The Mop-Up Drill",
+      "category": "Clearance & Pattern",
+      "difficulty": "Intermediate",
+      "scoringMode": "ladder",
+      "targetAttempts": 24,
+      "parSuccessRate": 75,
+      "description": "Rack 7 balls of your chosen colour plus the Black in a tight triangle, break from baulk, and clear all 7 plus the Black (+1 pt per ball). Each cleared rack advances a level and adds 1 opposite-colour blocker ball up to Level 8 (full 15-ball pack), across multiple rounds.",
+      "coachingTips": [
+        "Pick Reds or Yellows before breaking Level 1 (7 object balls + Black).",
+        "As blocker balls are added in Levels 2–8, use controlled stun or cannons to clear traffic around the Black.",
+        "On clearing Level 8 (7 target + 7 blockers + Black), either Complete the round or keep repeating Level 8 for a high score.",
+        "Score +1 pt per ball potted and compare the level and score reached across all rounds in a session."
+      ],
+      "balls": [
+        {
+          "id": "mop-cue",
+          "number": 0,
+          "x": 21,
+          "y": 25
+        },
+        {
+          "id": "mop-black",
+          "number": 8,
+          "x": 79.3,
+          "y": 25
+        },
+        {
+          "id": "mop-1",
+          "number": 1,
+          "x": 75,
+          "y": 25
+        },
+        {
+          "id": "mop-2",
+          "number": 2,
+          "x": 77.15,
+          "y": 23.76
+        },
+        {
+          "id": "mop-3",
+          "number": 3,
+          "x": 77.15,
+          "y": 26.24
+        },
+        {
+          "id": "mop-4",
+          "number": 4,
+          "x": 79.3,
+          "y": 22.52
+        },
+        {
+          "id": "mop-5",
+          "number": 5,
+          "x": 79.3,
+          "y": 27.48
+        },
+        {
+          "id": "mop-6",
+          "number": 6,
+          "x": 81.45,
+          "y": 23.76
+        },
+        {
+          "id": "mop-7",
+          "number": 7,
+          "x": 81.45,
+          "y": 26.24
+        }
+      ],
+      "zones": [],
+      "paths": [],
+      "modules": {
+        "scoring": {
+          "mode": "standard",
+          "potPoints": 1,
+          "zoneBonusPoints": 2,
+          "missPenalty": 0,
+          "targetPoints": 20,
+          "startingLives": 3
+        },
+        "progression": {
+          "enabled": false,
+          "advanceBy": "streak",
+          "threshold": 3,
+          "resetOnMiss": false,
+          "levels": [
+            {
+              "id": "lvl-1",
+              "name": "Level 1 · Foundation",
+              "targetReps": 5,
+              "zoneScale": 1.25,
+              "cueNote": "Focus on clean cue alignment at comfortable pocket pace."
+            },
+            {
+              "id": "lvl-2",
+              "name": "Level 2 · Tight Control",
+              "targetReps": 5,
+              "zoneScale": 0.9,
+              "cueNote": "Tighten landing zone tolerance and hold pace steady."
+            },
+            {
+              "id": "lvl-3",
+              "name": "Level 3 · Match Pressure",
+              "targetReps": 5,
+              "zoneScale": 0.7,
+              "cueNote": "Match precision: strict zone target with zero room for drift."
+            }
+          ]
+        },
+        "repSchedule": {
+          "enabled": false,
+          "repsPerSet": 5,
+          "totalSets": 4,
+          "mirrorAlternateSets": false
+        },
+        "constraints": {
+          "placementRule": "baulk-d",
+          "shotClockSeconds": 0
+        },
+        "customRules": {
+          "enabled": true,
+          "tableSyncMode": "diagram",
+          "respotMode": "original-slot",
+          "initialBallInHand": false,
+          "allowNegativeScore": false,
+          "startingLives": 0,
+          "endConditions": {
+            "clearAllBalls": false,
+            "targetPoints": null,
+            "maxAttempts": null,
+            "allowManualFinish": true
+          },
+          "progressiveRack": {
+            "enabled": true,
+            "targetColor": "red",
+            "startingBlockers": 0,
+            "maxBlockers": 7,
+            "repeatFinalLevel": true,
+            "totalRounds": 3
+          },
+          "buttons": [
+            {
+              "id": "btn-mop-target",
+              "label": "Pot Red",
+              "tone": "crimson",
+              "shortcut": "1",
+              "requiresColorOnTable": "red",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "r-mop-target",
+                  "conditions": [
+                    {
+                      "id": "c-mop-1",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-mop-pot",
+                      "type": "pot-color",
+                      "color": "red"
+                    },
+                    {
+                      "id": "a-mop-pts",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a-mop-stk",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "btn-mop-black",
+              "label": "Pot Black (Next Level)",
+              "tone": "emerald",
+              "shortcut": "2",
+              "requiresColorOnTable": "black",
+              "requiresNoColorOnTable": "red",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "r-mop-black",
+                  "conditions": [
+                    {
+                      "id": "c-mop-blk",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-mop-blk-pot",
+                      "type": "pot-color",
+                      "color": "black"
+                    },
+                    {
+                      "id": "a-mop-blk-pts",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a-mop-blk-stk",
+                      "type": "increment-streak"
+                    },
+                    {
+                      "id": "a-mop-adv",
+                      "type": "advance-rack-level"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "btn-mop-miss",
+              "label": "Miss / End Round",
+              "tone": "slate",
+              "shortcut": "3",
+              "countsAsAttempt": true,
+              "countsAsMade": false,
+              "rules": [
+                {
+                  "id": "r-mop-miss",
+                  "conditions": [
+                    {
+                      "id": "c-mop-miss",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-mop-rst",
+                      "type": "reset-streak"
+                    },
+                    {
+                      "id": "a-mop-end",
+                      "type": "end-round"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-10-03T14:00:00.000Z"
+    }
+  ]
+}

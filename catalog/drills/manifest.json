@@ -1,8 +1,22 @@
 {
   "files": [
+    "drill-1-cushion-snooker-escape.json",
     "drill-14-1-straight-pool-practice-v4.json",
     "drill-15-ball-full-clearance-v3.json",
     "drill-15-straight-shots-v1.json",
-    "drill-straight-line-15-ball-v4.json"
+    "drill-2-cushion-baulk-kick.json",
+    "drill-6-ball-congested-dish.json",
+    "drill-7-red-black-clearance.json",
+    "drill-7ft-blackball-break-squat.json",
+    "drill-7ft-cluster-split-finish.json",
+    "drill-7r-7y-center-black-challenge.json",
+    "drill-baulk-thin-cut-safety-tuck.json",
+    "drill-baulk-to-black-straight-in.json",
+    "drill-cross-table-middle-double.json",
+    "drill-middle-pocket-3-zone-shape.json",
+    "drill-rounded-jaw-rail-cuts.json",
+    "drill-straight-line-15-ball-v4.json",
+    "drill-the-mop-up-drill.json",
+    "drill-two-cushion-shape-on-the-black.json"
   ]
 }

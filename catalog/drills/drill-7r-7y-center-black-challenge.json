@@ -1,0 +1,462 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-7r7y-center-black",
+      "name": "7R / 7Y Center-Black Challenge",
+      "category": "Clearance & Pattern",
+      "difficulty": "Pro",
+      "scoringMode": "clearance",
+      "targetAttempts": 15,
+      "parSuccessRate": 70,
+      "description": "Start with the Black in the center, 7 Yellows on the left, 7 Reds on the right, and Ball in Hand. Pot balls for +1 pt. Missing replaces the last potted ball plus 1 opposite-color ball (if potted) and costs -1 pt; taking Ball in Hand or missing on the Black alone puts 2 balls back.",
+      "coachingTips": [
+        "Open with Ball in Hand to clear awkward cushion reds or yellows before touching the center.",
+        "Missing is doubly costly when both colors have been potted — prioritize high-percentage pots over hero cuts.",
+        "Taking Ball in Hand puts 2 potted balls back, so save it only when truly snookered.",
+        "All button rules, points, and re-spot behaviors can be edited in the Modular Designer."
+      ],
+      "balls": [
+        {
+          "id": "7r7y-cue",
+          "number": 0,
+          "x": 21,
+          "y": 25
+        },
+        {
+          "id": "7r7y-black",
+          "number": 8,
+          "x": 50,
+          "y": 25
+        },
+        {
+          "id": "7r7y-y1",
+          "number": 9,
+          "x": 16,
+          "y": 12
+        },
+        {
+          "id": "7r7y-y2",
+          "number": 10,
+          "x": 24,
+          "y": 10
+        },
+        {
+          "id": "7r7y-y3",
+          "number": 11,
+          "x": 32,
+          "y": 14
+        },
+        {
+          "id": "7r7y-y4",
+          "number": 12,
+          "x": 18,
+          "y": 25
+        },
+        {
+          "id": "7r7y-y5",
+          "number": 13,
+          "x": 34,
+          "y": 25
+        },
+        {
+          "id": "7r7y-y6",
+          "number": 14,
+          "x": 24,
+          "y": 39
+        },
+        {
+          "id": "7r7y-y7",
+          "number": 15,
+          "x": 16,
+          "y": 37
+        },
+        {
+          "id": "7r7y-r1",
+          "number": 1,
+          "x": 68,
+          "y": 14
+        },
+        {
+          "id": "7r7y-r2",
+          "number": 2,
+          "x": 76,
+          "y": 10
+        },
+        {
+          "id": "7r7y-r3",
+          "number": 3,
+          "x": 84,
+          "y": 12
+        },
+        {
+          "id": "7r7y-r4",
+          "number": 4,
+          "x": 66,
+          "y": 25
+        },
+        {
+          "id": "7r7y-r5",
+          "number": 5,
+          "x": 82,
+          "y": 25
+        },
+        {
+          "id": "7r7y-r6",
+          "number": 6,
+          "x": 76,
+          "y": 39
+        },
+        {
+          "id": "7r7y-r7",
+          "number": 7,
+          "x": 84,
+          "y": 37
+        }
+      ],
+      "zones": [],
+      "paths": [],
+      "modules": {
+        "scoring": {
+          "mode": "standard",
+          "potPoints": 1,
+          "zoneBonusPoints": 2,
+          "missPenalty": 0,
+          "targetPoints": 20,
+          "startingLives": 3
+        },
+        "progression": {
+          "enabled": false,
+          "advanceBy": "streak",
+          "threshold": 3,
+          "resetOnMiss": false,
+          "levels": [
+            {
+              "id": "lvl-1",
+              "name": "Level 1 · Foundation",
+              "targetReps": 5,
+              "zoneScale": 1.25,
+              "cueNote": "Focus on clean cue alignment at comfortable pocket pace."
+            },
+            {
+              "id": "lvl-2",
+              "name": "Level 2 · Tight Control",
+              "targetReps": 5,
+              "zoneScale": 0.9,
+              "cueNote": "Tighten landing zone tolerance and hold pace steady."
+            },
+            {
+              "id": "lvl-3",
+              "name": "Level 3 · Match Pressure",
+              "targetReps": 5,
+              "zoneScale": 0.7,
+              "cueNote": "Match precision: strict zone target with zero room for drift."
+            }
+          ]
+        },
+        "repSchedule": {
+          "enabled": false,
+          "repsPerSet": 5,
+          "totalSets": 4,
+          "mirrorAlternateSets": false
+        },
+        "constraints": {
+          "placementRule": "ball-in-hand",
+          "shotClockSeconds": 0
+        },
+        "customRules": {
+          "enabled": true,
+          "tableSyncMode": "diagram",
+          "respotMode": "original-slot",
+          "initialBallInHand": true,
+          "allowNegativeScore": true,
+          "startingLives": 0,
+          "endConditions": {
+            "clearAllBalls": true,
+            "targetPoints": null,
+            "maxAttempts": null,
+            "allowManualFinish": true
+          },
+          "buttons": [
+            {
+              "id": "btn-pot-red",
+              "label": "Pot Red",
+              "tone": "crimson",
+              "shortcut": "1",
+              "requiresColorOnTable": "red",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "r-pot-red",
+                  "label": "+1 pt & remove Red",
+                  "conditions": [
+                    {
+                      "id": "c1",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a1",
+                      "type": "pot-color",
+                      "color": "red"
+                    },
+                    {
+                      "id": "a2",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a3",
+                      "type": "consume-ball-in-hand"
+                    },
+                    {
+                      "id": "a4",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "btn-pot-yellow",
+              "label": "Pot Yellow",
+              "tone": "brass",
+              "shortcut": "2",
+              "requiresColorOnTable": "yellow",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "r-pot-yellow",
+                  "label": "+1 pt & remove Yellow",
+                  "conditions": [
+                    {
+                      "id": "c1",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a1",
+                      "type": "pot-color",
+                      "color": "yellow"
+                    },
+                    {
+                      "id": "a2",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a3",
+                      "type": "consume-ball-in-hand"
+                    },
+                    {
+                      "id": "a4",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "btn-pot-black",
+              "label": "Pot Black",
+              "tone": "emerald",
+              "shortcut": "3",
+              "requiresColorOnTable": "black",
+              "requiresOnlyBlackLeft": true,
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "r-pot-black",
+                  "label": "+1 pt & clear Black",
+                  "conditions": [
+                    {
+                      "id": "c1",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a1",
+                      "type": "pot-color",
+                      "color": "black"
+                    },
+                    {
+                      "id": "a2",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a3",
+                      "type": "consume-ball-in-hand"
+                    },
+                    {
+                      "id": "a4",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "btn-miss",
+              "label": "Miss",
+              "tone": "slate",
+              "shortcut": "4",
+              "countsAsAttempt": true,
+              "countsAsMade": false,
+              "rules": [
+                {
+                  "id": "r-miss-all-on-table",
+                  "label": "If all balls on table (0 potted): lose 1 pt only",
+                  "conditions": [
+                    {
+                      "id": "c-all-table",
+                      "type": "all-balls-on-table"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-pen0",
+                      "type": "adjust-score",
+                      "value": -1
+                    },
+                    {
+                      "id": "a-rst0",
+                      "type": "reset-streak"
+                    }
+                  ],
+                  "stopAfterMatch": true
+                },
+                {
+                  "id": "r-miss-black-only",
+                  "label": "Else if only Black left: put 2 balls back (1 of each color) & -1 pt",
+                  "conditions": [
+                    {
+                      "id": "c-black",
+                      "type": "only-black-remains"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-ret2",
+                      "type": "return-n-potted",
+                      "value": 2
+                    },
+                    {
+                      "id": "a-pen",
+                      "type": "adjust-score",
+                      "value": -1
+                    },
+                    {
+                      "id": "a-rst",
+                      "type": "reset-streak"
+                    }
+                  ],
+                  "stopAfterMatch": true
+                },
+                {
+                  "id": "r-miss-no-opp",
+                  "label": "Else if no opposite color potted: put 2 same color back & -1 pt",
+                  "conditions": [
+                    {
+                      "id": "c-no-opp",
+                      "type": "no-opposite-potted"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-last-same",
+                      "type": "return-last-potted"
+                    },
+                    {
+                      "id": "a-same",
+                      "type": "return-same-color"
+                    },
+                    {
+                      "id": "a-pen-same",
+                      "type": "adjust-score",
+                      "value": -1
+                    },
+                    {
+                      "id": "a-rst-same",
+                      "type": "reset-streak"
+                    }
+                  ],
+                  "stopAfterMatch": true
+                },
+                {
+                  "id": "r-miss-standard",
+                  "label": "Else replace last potted + 1 opposite color & -1 pt",
+                  "conditions": [
+                    {
+                      "id": "c-all",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-last",
+                      "type": "return-last-potted"
+                    },
+                    {
+                      "id": "a-opp",
+                      "type": "return-opposite-color"
+                    },
+                    {
+                      "id": "a-pen2",
+                      "type": "adjust-score",
+                      "value": -1
+                    },
+                    {
+                      "id": "a-rst2",
+                      "type": "reset-streak"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "btn-bih",
+              "label": "Take Ball in Hand",
+              "tone": "slate",
+              "shortcut": "5",
+              "countsAsAttempt": false,
+              "countsAsMade": false,
+              "rules": [
+                {
+                  "id": "r-bih",
+                  "label": "Grant Ball in Hand & put 2 potted balls back",
+                  "conditions": [
+                    {
+                      "id": "c1",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a1",
+                      "type": "grant-ball-in-hand"
+                    },
+                    {
+                      "id": "a2",
+                      "type": "return-n-potted",
+                      "value": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-10-03T12:00:00.000Z"
+    }
+  ]
+}

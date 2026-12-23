@@ -1,0 +1,106 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-black-off-cushion",
+      "name": "Two-Cushion Shape on the Black",
+      "category": "Cue Ball Control",
+      "difficulty": "Pro",
+      "scoringMode": "reps",
+      "targetAttempts": 15,
+      "parSuccessRate": 60,
+      "description": "Pot the final red in the top corner with running side to bring the cue ball around two cushions for an easy pot on the Black.",
+      "coachingTips": [
+        "A 7ft cloth speeds up fast with running english — keep stroke speed controlled.",
+        "Aim through the red first, then apply half a tip of top-right to widen the second cushion angle.",
+        "Target landing inside the box for a natural angle on the Black into the bottom corner."
+      ],
+      "balls": [
+        {
+          "id": "tc-cue",
+          "number": 0,
+          "x": 44,
+          "y": 28
+        },
+        {
+          "id": "tc-1",
+          "number": 1,
+          "x": 82,
+          "y": 13
+        },
+        {
+          "id": "tc-8",
+          "number": 8,
+          "x": 75,
+          "y": 39
+        },
+        {
+          "id": "tc-9",
+          "number": 9,
+          "x": 62,
+          "y": 25
+        }
+      ],
+      "zones": [
+        {
+          "id": "tc-z1",
+          "x": 56,
+          "y": 36,
+          "r": 5.5,
+          "label": "Black Angle"
+        }
+      ],
+      "paths": [
+        {
+          "id": "tc-p1",
+          "points": [
+            {
+              "x": 44,
+              "y": 28
+            },
+            {
+              "x": 82,
+              "y": 13
+            },
+            {
+              "x": 98,
+              "y": 20
+            },
+            {
+              "x": 88,
+              "y": 48
+            },
+            {
+              "x": 56,
+              "y": 36
+            }
+          ],
+          "kind": "cue",
+          "step": 1
+        },
+        {
+          "id": "tc-p2",
+          "points": [
+            {
+              "x": 82,
+              "y": 13
+            },
+            {
+              "x": 97.5,
+              "y": 2.5
+            }
+          ],
+          "kind": "shot"
+        }
+      ],
+      "english": {
+        "x": 0.35,
+        "y": -0.35,
+        "speed": 2
+      },
+      "createdAt": "2026-10-06T10:00:00.000Z"
+    }
+  ]
+}

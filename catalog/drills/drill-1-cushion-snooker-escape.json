@@ -1,0 +1,75 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-one-cushion-escape",
+      "name": "1-Cushion Snooker Escape",
+      "category": "Doubles & Escapes",
+      "difficulty": "Foundation",
+      "scoringMode": "reps",
+      "targetAttempts": 20,
+      "parSuccessRate": 75,
+      "description": "Escape a full snooker behind two opponent yellows by kicking off the top cushion to hit your red cleanly and avoid giving away two shots.",
+      "coachingTips": [
+        "Use the midpoint mirror method off the top rail before aiming.",
+        "Play at gentle speed (2/5) so if you hit full, the white stays close to your target.",
+        "Count Made only when you strike the red cleanly and drive a ball to a cushion (Blackball rule)."
+      ],
+      "balls": [
+        {
+          "id": "se-cue",
+          "number": 0,
+          "x": 26,
+          "y": 34
+        },
+        {
+          "id": "se-9",
+          "number": 9,
+          "x": 47,
+          "y": 32
+        },
+        {
+          "id": "se-10",
+          "number": 10,
+          "x": 51,
+          "y": 36
+        },
+        {
+          "id": "se-1",
+          "number": 1,
+          "x": 74,
+          "y": 35
+        }
+      ],
+      "zones": [],
+      "paths": [
+        {
+          "id": "se-p1",
+          "points": [
+            {
+              "x": 26,
+              "y": 34
+            },
+            {
+              "x": 50,
+              "y": 2
+            },
+            {
+              "x": 74,
+              "y": 35
+            }
+          ],
+          "kind": "bank"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": 0,
+        "speed": 2
+      },
+      "createdAt": "2026-10-08T10:00:00.000Z"
+    }
+  ]
+}

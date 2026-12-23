@@ -1,0 +1,212 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "engines": [
+    {
+      "id": "rules-vertical-line",
+      "name": "Vertical Line Alternating Colors",
+      "description": "Alternating-color clearance with a custom line layout.",
+      "rules": {
+        "enabled": true,
+        "tableSyncMode": "diagram",
+        "respotMode": "original-slot",
+        "initialBallInHand": true,
+        "allowNegativeScore": true,
+        "startingLives": 0,
+        "endConditions": {
+          "clearAllBalls": true,
+          "targetPoints": null,
+          "maxAttempts": null,
+          "allowManualFinish": true
+        },
+        "buttons": [
+          {
+            "id": "btn-pot-red",
+            "label": "Pot Red",
+            "tone": "crimson",
+            "shortcut": "1",
+            "requiresColorOnTable": "red",
+            "requiresAlternateColor": false,
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-pot-red",
+                "label": "+1 pt & remove Red",
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a1",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a2",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a3",
+                    "type": "consume-ball-in-hand"
+                  },
+                  {
+                    "id": "a4",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-pot-yellow",
+            "label": "Pot Yellow",
+            "tone": "brass",
+            "shortcut": "2",
+            "requiresColorOnTable": "yellow",
+            "requiresAlternateColor": false,
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-pot-yellow",
+                "label": "+1 pt & remove Yellow",
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a1",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a2",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a3",
+                    "type": "consume-ball-in-hand"
+                  },
+                  {
+                    "id": "a4",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-pot-black",
+            "label": "Pot Black",
+            "tone": "slate",
+            "shortcut": "3",
+            "requiresColorOnTable": "black",
+            "requiresOnlyBlackLeft": true,
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-pot-black",
+                "label": "+1 pt & clear Black",
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a1",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "a2",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a3",
+                    "type": "consume-ball-in-hand"
+                  },
+                  {
+                    "id": "a4",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-miss",
+            "label": "Miss",
+            "tone": "slate",
+            "shortcut": "M",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "rules": [
+              {
+                "id": "r-miss-all-on-table",
+                "label": "All 15 on table → -1 pt",
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "type": "all-balls-on-table"
+                  }
+                ],
+                "stopAfterMatch": true,
+                "actions": [
+                  {
+                    "id": "a1",
+                    "type": "adjust-score",
+                    "value": -1
+                  },
+                  {
+                    "id": "a2",
+                    "type": "reset-streak"
+                  }
+                ]
+              },
+              {
+                "id": "r-miss-replace-last",
+                "label": "Replace last potted & -1 pt",
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a1",
+                    "type": "return-last-potted"
+                  },
+                  {
+                    "id": "a2",
+                    "type": "adjust-score",
+                    "value": -1
+                  },
+                  {
+                    "id": "a3",
+                    "type": "reset-streak"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2026-10-03T12:00:00.000Z"
+    }
+  ]
+}

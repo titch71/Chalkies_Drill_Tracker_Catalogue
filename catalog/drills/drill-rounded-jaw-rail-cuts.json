@@ -1,0 +1,198 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-rounded-jaw-cuts",
+      "name": "Rounded-Jaw Rail Cuts",
+      "category": "Potting & Cut Shots",
+      "difficulty": "Intermediate",
+      "scoringMode": "reps",
+      "targetAttempts": 18,
+      "parSuccessRate": 65,
+      "description": "Cut reds sitting a ball-width off the top cushion past the rounded pocket knuckle into the corner. Progresses across 3 tightness levels.",
+      "coachingTips": [
+        "On UK 7ft tables, hitting the near knuckle too hard rattles the ball out.",
+        "Aim for the centre of the pocket opening at soft-to-medium pace.",
+        "Use natural follow to bring the white out toward centre-table."
+      ],
+      "balls": [
+        {
+          "id": "rj-cue",
+          "number": 0,
+          "x": 35,
+          "y": 24
+        },
+        {
+          "id": "rj-1",
+          "number": 1,
+          "x": 58,
+          "y": 8
+        },
+        {
+          "id": "rj-2",
+          "number": 2,
+          "x": 70,
+          "y": 8
+        },
+        {
+          "id": "rj-3",
+          "number": 3,
+          "x": 82,
+          "y": 8
+        }
+      ],
+      "zones": [
+        {
+          "id": "rj-z1",
+          "x": 75,
+          "y": 24,
+          "r": 6,
+          "label": "Centre"
+        }
+      ],
+      "paths": [
+        {
+          "id": "rj-p1",
+          "points": [
+            {
+              "x": 35,
+              "y": 24
+            },
+            {
+              "x": 70,
+              "y": 8
+            },
+            {
+              "x": 75,
+              "y": 24
+            }
+          ],
+          "kind": "cue",
+          "step": 1
+        },
+        {
+          "id": "rj-p2",
+          "points": [
+            {
+              "x": 70,
+              "y": 8
+            },
+            {
+              "x": 97.5,
+              "y": 2.5
+            }
+          ],
+          "kind": "shot"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": -0.35,
+        "speed": 2
+      },
+      "modules": {
+        "scoring": {
+          "mode": "standard",
+          "potPoints": 1,
+          "zoneBonusPoints": 2,
+          "missPenalty": 0,
+          "targetPoints": 20,
+          "startingLives": 3
+        },
+        "progression": {
+          "enabled": true,
+          "advanceBy": "streak",
+          "threshold": 3,
+          "resetOnMiss": false,
+          "levels": [
+            {
+              "id": "rj-l1",
+              "name": "Level 1 · Pocket Speed",
+              "targetReps": 6,
+              "zoneScale": 1.25,
+              "cueNote": "Pot the rail red cleanly and reach the wide centre box."
+            },
+            {
+              "id": "rj-l2",
+              "name": "Level 2 · Controlled Top",
+              "targetReps": 6,
+              "zoneScale": 0.9,
+              "cueNote": "Use top spin to glide into the tighter centre zone."
+            },
+            {
+              "id": "rj-l3",
+              "name": "Level 3 · Match Precision",
+              "targetReps": 6,
+              "zoneScale": 0.65,
+              "cueNote": "Tight target zone — zero knuckle rattle allowed."
+            }
+          ]
+        },
+        "repSchedule": {
+          "enabled": false,
+          "repsPerSet": 5,
+          "totalSets": 4,
+          "mirrorAlternateSets": false
+        },
+        "constraints": {
+          "placementRule": "fixed",
+          "shotClockSeconds": 0
+        },
+        "customRules": {
+          "enabled": false,
+          "tableSyncMode": "diagram",
+          "respotMode": "original-slot",
+          "initialBallInHand": false,
+          "allowNegativeScore": true,
+          "startingLives": 0,
+          "endConditions": {
+            "clearAllBalls": true,
+            "targetPoints": null,
+            "maxAttempts": null,
+            "allowManualFinish": true
+          },
+          "buttons": [
+            {
+              "id": "btn-new-1798042916004",
+              "label": "Pot Ball",
+              "tone": "emerald",
+              "shortcut": "1",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "rule-new-1798042916004",
+                  "conditions": [
+                    {
+                      "id": "c-new-1798042916004",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-pot-1798042916004",
+                      "type": "pot-color",
+                      "color": "red"
+                    },
+                    {
+                      "id": "a-pts-1798042916004",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a-stk-1798042916004",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-10-02T10:00:00.000Z"
+    }
+  ]
+}

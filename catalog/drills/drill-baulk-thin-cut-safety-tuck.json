@@ -1,0 +1,97 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-baulk-safety-tuck",
+      "name": "Baulk Thin-Cut Safety Tuck",
+      "category": "Safety & Break",
+      "difficulty": "Intermediate",
+      "scoringMode": "reps",
+      "targetAttempts": 16,
+      "parSuccessRate": 68,
+      "description": "Clip the red lightly to send it up-table while sliding the cue ball gently behind the cluster of yellows in baulk.",
+      "coachingTips": [
+        "Prioritise cue ball speed so you never roll past the blocker yellow.",
+        "Ensure either the red or cue ball touches a cushion to satisfy Blackball rules.",
+        "Log Made only when the opponent is left with zero direct pot or easy snooker escape."
+      ],
+      "balls": [
+        {
+          "id": "st-cue",
+          "number": 0,
+          "x": 21,
+          "y": 14
+        },
+        {
+          "id": "st-1",
+          "number": 1,
+          "x": 60,
+          "y": 14
+        },
+        {
+          "id": "st-9",
+          "number": 9,
+          "x": 35,
+          "y": 32
+        },
+        {
+          "id": "st-10",
+          "number": 10,
+          "x": 39,
+          "y": 35
+        }
+      ],
+      "zones": [
+        {
+          "id": "st-z1",
+          "x": 28,
+          "y": 36,
+          "r": 5,
+          "label": "Hook"
+        }
+      ],
+      "paths": [
+        {
+          "id": "st-p1",
+          "points": [
+            {
+              "x": 21,
+              "y": 14
+            },
+            {
+              "x": 60,
+              "y": 14
+            },
+            {
+              "x": 28,
+              "y": 36
+            }
+          ],
+          "kind": "cue"
+        },
+        {
+          "id": "st-p2",
+          "points": [
+            {
+              "x": 60,
+              "y": 14
+            },
+            {
+              "x": 96,
+              "y": 20
+            }
+          ],
+          "kind": "shot"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": 0.2,
+        "speed": 1
+      },
+      "createdAt": "2026-10-11T10:00:00.000Z"
+    }
+  ]
+}

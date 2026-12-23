@@ -1,0 +1,79 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-two-cushion-escape",
+      "name": "2-Cushion Baulk Kick",
+      "category": "Doubles & Escapes",
+      "difficulty": "Pro",
+      "scoringMode": "reps",
+      "targetAttempts": 16,
+      "parSuccessRate": 50,
+      "description": "Escape a tight snooker by going two cushions around the top-right corner to contact a yellow tucked near the side rail.",
+      "coachingTips": [
+        "A touch of running side opens up the rebound off the second cushion.",
+        "Visualise the pocket corner geometry — keep clear of the corner jaws on your first rail.",
+        "Log Made only on a legal cushion-driving hit."
+      ],
+      "balls": [
+        {
+          "id": "2c-cue",
+          "number": 0,
+          "x": 64,
+          "y": 25
+        },
+        {
+          "id": "2c-1",
+          "number": 1,
+          "x": 46,
+          "y": 22
+        },
+        {
+          "id": "2c-2",
+          "number": 2,
+          "x": 46,
+          "y": 28
+        },
+        {
+          "id": "2c-9",
+          "number": 9,
+          "x": 26,
+          "y": 38
+        }
+      ],
+      "zones": [],
+      "paths": [
+        {
+          "id": "2c-p1",
+          "points": [
+            {
+              "x": 64,
+              "y": 25
+            },
+            {
+              "x": 48,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 18
+            },
+            {
+              "x": 26,
+              "y": 38
+            }
+          ],
+          "kind": "bank"
+        }
+      ],
+      "english": {
+        "x": -0.3,
+        "y": 0,
+        "speed": 3
+      },
+      "createdAt": "2026-10-09T10:00:00.000Z"
+    }
+  ]
+}

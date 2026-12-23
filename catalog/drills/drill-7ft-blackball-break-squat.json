@@ -1,0 +1,151 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-blackball-break",
+      "name": "7ft Blackball Break & Squat",
+      "category": "Safety & Break",
+      "difficulty": "Pro",
+      "scoringMode": "reps",
+      "targetAttempts": 15,
+      "parSuccessRate": 60,
+      "description": "Break the 15-ball English 8-ball pack from the baulk line, sink a ball cleanly on the break, and park the cue ball near centre-table.",
+      "coachingTips": [
+        "Strike the head ball squarely or slightly off-centre with low-centre white at speed 5.",
+        "Keep your head still on impact — lunging causes glancing hits and dry breaks.",
+        "Log Made when at least 1 ball drops and the white finishes inside the centre zone."
+      ],
+      "balls": [
+        {
+          "id": "bb-cue",
+          "number": 0,
+          "x": 21,
+          "y": 25
+        },
+        {
+          "id": "bb-1",
+          "number": 1,
+          "x": 75,
+          "y": 25
+        },
+        {
+          "id": "bb-9",
+          "number": 9,
+          "x": 78,
+          "y": 23
+        },
+        {
+          "id": "bb-2",
+          "number": 2,
+          "x": 78,
+          "y": 27
+        },
+        {
+          "id": "bb-3",
+          "number": 3,
+          "x": 81,
+          "y": 21
+        },
+        {
+          "id": "bb-8",
+          "number": 8,
+          "x": 81,
+          "y": 25
+        },
+        {
+          "id": "bb-10",
+          "number": 10,
+          "x": 81,
+          "y": 29
+        },
+        {
+          "id": "bb-11",
+          "number": 11,
+          "x": 84,
+          "y": 19
+        },
+        {
+          "id": "bb-4",
+          "number": 4,
+          "x": 84,
+          "y": 23
+        },
+        {
+          "id": "bb-12",
+          "number": 12,
+          "x": 84,
+          "y": 27
+        },
+        {
+          "id": "bb-5",
+          "number": 5,
+          "x": 84,
+          "y": 31
+        },
+        {
+          "id": "bb-6",
+          "number": 6,
+          "x": 87,
+          "y": 17
+        },
+        {
+          "id": "bb-13",
+          "number": 13,
+          "x": 87,
+          "y": 21
+        },
+        {
+          "id": "bb-14",
+          "number": 14,
+          "x": 87,
+          "y": 25
+        },
+        {
+          "id": "bb-7",
+          "number": 7,
+          "x": 87,
+          "y": 29
+        },
+        {
+          "id": "bb-15",
+          "number": 15,
+          "x": 87,
+          "y": 33
+        }
+      ],
+      "zones": [
+        {
+          "id": "bb-z1",
+          "x": 46,
+          "y": 25,
+          "r": 7.5,
+          "label": "Park"
+        }
+      ],
+      "paths": [
+        {
+          "id": "bb-p1",
+          "points": [
+            {
+              "x": 21,
+              "y": 25
+            },
+            {
+              "x": 75,
+              "y": 25
+            }
+          ],
+          "kind": "cue"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": 0.2,
+        "speed": 5
+      },
+      "createdAt": "2026-10-12T10:00:00.000Z"
+    }
+  ]
+}

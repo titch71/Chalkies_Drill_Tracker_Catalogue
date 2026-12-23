@@ -1,0 +1,143 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "engines": [
+    {
+      "id": "rules-mop-up",
+      "name": "Progressive Mop-Up",
+      "description": "Progressive rack scoring with blocker and final-level control.",
+      "rules": {
+        "enabled": true,
+        "tableSyncMode": "diagram",
+        "respotMode": "original-slot",
+        "initialBallInHand": false,
+        "allowNegativeScore": false,
+        "startingLives": 0,
+        "endConditions": {
+          "clearAllBalls": false,
+          "targetPoints": null,
+          "maxAttempts": null,
+          "allowManualFinish": true
+        },
+        "progressiveRack": {
+          "enabled": true,
+          "targetColor": "red",
+          "startingBlockers": 0,
+          "maxBlockers": 7,
+          "repeatFinalLevel": true,
+          "totalRounds": 3
+        },
+        "buttons": [
+          {
+            "id": "btn-mop-target",
+            "label": "Pot Red",
+            "tone": "crimson",
+            "shortcut": "1",
+            "requiresColorOnTable": "red",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-mop-target",
+                "conditions": [
+                  {
+                    "id": "c-mop-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-mop-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-mop-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-mop-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-mop-black",
+            "label": "Pot Black (Next Level)",
+            "tone": "emerald",
+            "shortcut": "2",
+            "requiresColorOnTable": "black",
+            "requiresNoColorOnTable": "red",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "rules": [
+              {
+                "id": "r-mop-black",
+                "conditions": [
+                  {
+                    "id": "c-mop-blk",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-mop-blk-pot",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "a-mop-blk-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-mop-blk-stk",
+                    "type": "increment-streak"
+                  },
+                  {
+                    "id": "a-mop-adv",
+                    "type": "advance-rack-level"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-mop-miss",
+            "label": "Miss / End Round",
+            "tone": "slate",
+            "shortcut": "3",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "rules": [
+              {
+                "id": "r-mop-miss",
+                "conditions": [
+                  {
+                    "id": "c-mop-miss",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-mop-rst",
+                    "type": "reset-streak"
+                  },
+                  {
+                    "id": "a-mop-end",
+                    "type": "end-round"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2026-10-03T14:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-cross-double",
+      "name": "Cross-Table Middle Double",
+      "category": "Doubles & Escapes",
+      "difficulty": "Intermediate",
+      "scoringMode": "reps",
+      "targetAttempts": 20,
+      "parSuccessRate": 55,
+      "description": "Double (bank) a red across the 3ft width into the opposite middle pocket. Essential weapon when your path is blocked by yellows.",
+      "coachingTips": [
+        "Avoid hitting the middle pocket knuckle by playing at firm pocket speed.",
+        "Keep the cue flat and hit pure centre ball so cushion throw remains predictable.",
+        "Watch how the 2-inch ball rebounds cleanly off tight Supreme cushion rubber."
+      ],
+      "balls": [
+        {
+          "id": "cd-cue",
+          "number": 0,
+          "x": 35,
+          "y": 16
+        },
+        {
+          "id": "cd-1",
+          "number": 1,
+          "x": 50,
+          "y": 32
+        },
+        {
+          "id": "cd-9",
+          "number": 9,
+          "x": 64,
+          "y": 17
+        }
+      ],
+      "zones": [],
+      "paths": [
+        {
+          "id": "cd-p1",
+          "points": [
+            {
+              "x": 35,
+              "y": 16
+            },
+            {
+              "x": 50,
+              "y": 32
+            }
+          ],
+          "kind": "cue"
+        },
+        {
+          "id": "cd-p2",
+          "points": [
+            {
+              "x": 50,
+              "y": 32
+            },
+            {
+              "x": 50,
+              "y": 48
+            },
+            {
+              "x": 50,
+              "y": 2.5
+            }
+          ],
+          "kind": "bank"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": 0,
+        "speed": 3
+      },
+      "createdAt": "2026-10-07T10:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-7red-clearance",
+      "name": "7-Red & Black Clearance",
+      "category": "Clearance & Pattern",
+      "difficulty": "Intermediate",
+      "scoringMode": "clearance",
+      "targetAttempts": 12,
+      "parSuccessRate": 60,
+      "description": "Place all 7 Reds openly around the 7ft bed with the Black on its spot. Pot all 7 Reds followed by the Black in a single visit.",
+      "coachingTips": [
+        "Solve any awkward rail red first while you have cue ball in hand from baulk.",
+        "Keep your white in the middle lane to avoid getting trapped behind clusters.",
+        "Mark Made only for a clean full clearance including the Black."
+      ],
+      "balls": [
+        {
+          "id": "7r-cue",
+          "number": 0,
+          "x": 21,
+          "y": 25
+        },
+        {
+          "id": "7r-1",
+          "number": 1,
+          "x": 38,
+          "y": 14
+        },
+        {
+          "id": "7r-2",
+          "number": 2,
+          "x": 46,
+          "y": 36
+        },
+        {
+          "id": "7r-3",
+          "number": 3,
+          "x": 56,
+          "y": 16
+        },
+        {
+          "id": "7r-4",
+          "number": 4,
+          "x": 64,
+          "y": 32
+        },
+        {
+          "id": "7r-5",
+          "number": 5,
+          "x": 74,
+          "y": 12
+        },
+        {
+          "id": "7r-6",
+          "number": 6,
+          "x": 84,
+          "y": 38
+        },
+        {
+          "id": "7r-7",
+          "number": 7,
+          "x": 88,
+          "y": 19
+        },
+        {
+          "id": "7r-8",
+          "number": 8,
+          "x": 75,
+          "y": 25
+        }
+      ],
+      "zones": [
+        {
+          "id": "7r-z1",
+          "x": 58,
+          "y": 25,
+          "r": 6.5,
+          "label": "Key Ball"
+        }
+      ],
+      "paths": [
+        {
+          "id": "7r-p1",
+          "points": [
+            {
+              "x": 21,
+              "y": 25
+            },
+            {
+              "x": 38,
+              "y": 14
+            }
+          ],
+          "kind": "cue",
+          "step": 1
+        },
+        {
+          "id": "7r-p2",
+          "points": [
+            {
+              "x": 38,
+              "y": 14
+            },
+            {
+              "x": 50,
+              "y": 2
+            }
+          ],
+          "kind": "shot"
+        }
+      ],
+      "modules": {
+        "scoring": {
+          "mode": "clearance",
+          "potPoints": 1,
+          "zoneBonusPoints": 2,
+          "missPenalty": 0,
+          "targetPoints": 8,
+          "startingLives": 3
+        },
+        "progression": {
+          "enabled": false,
+          "advanceBy": "streak",
+          "threshold": 3,
+          "resetOnMiss": false,
+          "levels": [
+            {
+              "id": "lvl-1",
+              "name": "Level 1 · Foundation",
+              "targetReps": 5,
+              "zoneScale": 1.25,
+              "cueNote": "Focus on clean cue alignment at comfortable pocket pace."
+            },
+            {
+              "id": "lvl-2",
+              "name": "Level 2 · Tight Control",
+              "targetReps": 5,
+              "zoneScale": 0.9,
+              "cueNote": "Tighten landing zone tolerance and hold pace steady."
+            },
+            {
+              "id": "lvl-3",
+              "name": "Level 3 · Match Pressure",
+              "targetReps": 5,
+              "zoneScale": 0.7,
+              "cueNote": "Match precision: strict zone target with zero room for drift."
+            }
+          ]
+        },
+        "repSchedule": {
+          "enabled": false,
+          "repsPerSet": 5,
+          "totalSets": 4,
+          "mirrorAlternateSets": false
+        },
+        "constraints": {
+          "placementRule": "baulk-d",
+          "shotClockSeconds": 0
+        },
+        "customRules": {
+          "enabled": false,
+          "tableSyncMode": "diagram",
+          "respotMode": "original-slot",
+          "initialBallInHand": false,
+          "allowNegativeScore": true,
+          "startingLives": 0,
+          "endConditions": {
+            "clearAllBalls": true,
+            "targetPoints": null,
+            "maxAttempts": null,
+            "allowManualFinish": true
+          },
+          "buttons": [
+            {
+              "id": "btn-new-1798042916004",
+              "label": "Pot Ball",
+              "tone": "emerald",
+              "shortcut": "1",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "rule-new-1798042916004",
+                  "conditions": [
+                    {
+                      "id": "c-new-1798042916004",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-pot-1798042916004",
+                      "type": "pot-color",
+                      "color": "red"
+                    },
+                    {
+                      "id": "a-pts-1798042916004",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a-stk-1798042916004",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-10-03T10:00:00.000Z"
+    }
+  ]
+}

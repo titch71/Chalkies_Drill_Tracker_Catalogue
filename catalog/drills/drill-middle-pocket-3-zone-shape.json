@@ -1,0 +1,199 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-centre-pocket-shape",
+      "name": "Middle Pocket 3-Zone Shape",
+      "category": "Cue Ball Control",
+      "difficulty": "Foundation",
+      "scoringMode": "reps",
+      "targetAttempts": 18,
+      "parSuccessRate": 72,
+      "description": "Pot a yellow into the tight UK middle pocket and score +2 when the cue ball finishes inside your chosen zone (Follow, Stun, or Screw).",
+      "coachingTips": [
+        "Middle pockets on 7ft tables have a narrow entrance window — align squarely to the pocket.",
+        "Use touch-to-medium speed; heavy spin makes the white run out of control on small beds.",
+        "Cycle through Follow, Stun, and Screw targets evenly across your 3 sets of 6."
+      ],
+      "balls": [
+        {
+          "id": "mp-cue",
+          "number": 0,
+          "x": 32,
+          "y": 31
+        },
+        {
+          "id": "mp-9",
+          "number": 9,
+          "x": 48,
+          "y": 17
+        }
+      ],
+      "zones": [
+        {
+          "id": "mp-z1",
+          "x": 68,
+          "y": 11,
+          "r": 4.5,
+          "label": "Follow"
+        },
+        {
+          "id": "mp-z2",
+          "x": 64,
+          "y": 26,
+          "r": 4.5,
+          "label": "Stun"
+        },
+        {
+          "id": "mp-z3",
+          "x": 42,
+          "y": 38,
+          "r": 4.5,
+          "label": "Screw"
+        }
+      ],
+      "paths": [
+        {
+          "id": "mp-p1",
+          "points": [
+            {
+              "x": 32,
+              "y": 31
+            },
+            {
+              "x": 48,
+              "y": 17
+            },
+            {
+              "x": 64,
+              "y": 26
+            }
+          ],
+          "kind": "cue"
+        },
+        {
+          "id": "mp-p2",
+          "points": [
+            {
+              "x": 48,
+              "y": 17
+            },
+            {
+              "x": 50,
+              "y": 2
+            }
+          ],
+          "kind": "shot"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": 0.15,
+        "speed": 2
+      },
+      "modules": {
+        "scoring": {
+          "mode": "weighted",
+          "potPoints": 1,
+          "zoneBonusPoints": 2,
+          "missPenalty": 0,
+          "targetPoints": 24,
+          "startingLives": 3
+        },
+        "progression": {
+          "enabled": false,
+          "advanceBy": "streak",
+          "threshold": 3,
+          "resetOnMiss": false,
+          "levels": [
+            {
+              "id": "lvl-1",
+              "name": "Level 1 · Foundation",
+              "targetReps": 5,
+              "zoneScale": 1.25,
+              "cueNote": "Focus on clean cue alignment at comfortable pocket pace."
+            },
+            {
+              "id": "lvl-2",
+              "name": "Level 2 · Tight Control",
+              "targetReps": 5,
+              "zoneScale": 0.9,
+              "cueNote": "Tighten landing zone tolerance and hold pace steady."
+            },
+            {
+              "id": "lvl-3",
+              "name": "Level 3 · Match Pressure",
+              "targetReps": 5,
+              "zoneScale": 0.7,
+              "cueNote": "Match precision: strict zone target with zero room for drift."
+            }
+          ]
+        },
+        "repSchedule": {
+          "enabled": true,
+          "repsPerSet": 6,
+          "totalSets": 3,
+          "mirrorAlternateSets": true
+        },
+        "constraints": {
+          "placementRule": "fixed",
+          "shotClockSeconds": 0
+        },
+        "customRules": {
+          "enabled": false,
+          "tableSyncMode": "diagram",
+          "respotMode": "original-slot",
+          "initialBallInHand": false,
+          "allowNegativeScore": true,
+          "startingLives": 0,
+          "endConditions": {
+            "clearAllBalls": true,
+            "targetPoints": null,
+            "maxAttempts": null,
+            "allowManualFinish": true
+          },
+          "buttons": [
+            {
+              "id": "btn-new-1798042916005",
+              "label": "Pot Ball",
+              "tone": "emerald",
+              "shortcut": "1",
+              "countsAsAttempt": true,
+              "countsAsMade": true,
+              "rules": [
+                {
+                  "id": "rule-new-1798042916005",
+                  "conditions": [
+                    {
+                      "id": "c-new-1798042916005",
+                      "type": "always"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "id": "a-pot-1798042916005",
+                      "type": "pot-color",
+                      "color": "red"
+                    },
+                    {
+                      "id": "a-pts-1798042916005",
+                      "type": "adjust-score",
+                      "value": 1
+                    },
+                    {
+                      "id": "a-stk-1798042916005",
+                      "type": "increment-streak"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-10-04T10:00:00.000Z"
+    }
+  ]
+}

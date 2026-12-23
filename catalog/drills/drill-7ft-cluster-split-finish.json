@@ -1,0 +1,129 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "exportedAt": "2026-12-23T16:21:56.006Z",
+  "drills": [
+    {
+      "id": "e8b-cluster-split",
+      "name": "7ft Cluster Split & Finish",
+      "category": "Clearance & Pattern",
+      "difficulty": "Pro",
+      "scoringMode": "clearance",
+      "targetAttempts": 12,
+      "parSuccessRate": 55,
+      "description": "Pot the key red into the corner while cannoning into a pair of tied-up reds near the black spot, then clear the remaining balls and Black.",
+      "coachingTips": [
+        "Play off the tangent line with slight top to drive the white squarely into the cluster.",
+        "Choose medium speed (3/5) so you separate the balls without losing the white behind yellows.",
+        "Always verify an insurance red remains open before committing to the cannon."
+      ],
+      "balls": [
+        {
+          "id": "cs-cue",
+          "number": 0,
+          "x": 34,
+          "y": 14
+        },
+        {
+          "id": "cs-1",
+          "number": 1,
+          "x": 56,
+          "y": 12
+        },
+        {
+          "id": "cs-2",
+          "number": 2,
+          "x": 66,
+          "y": 23
+        },
+        {
+          "id": "cs-3",
+          "number": 3,
+          "x": 69,
+          "y": 25.5
+        },
+        {
+          "id": "cs-4",
+          "number": 4,
+          "x": 48,
+          "y": 38
+        },
+        {
+          "id": "cs-9",
+          "number": 9,
+          "x": 62,
+          "y": 36
+        },
+        {
+          "id": "cs-10",
+          "number": 10,
+          "x": 82,
+          "y": 15
+        },
+        {
+          "id": "cs-8",
+          "number": 8,
+          "x": 80,
+          "y": 32
+        }
+      ],
+      "ghostBalls": [
+        {
+          "id": "cs-gb1",
+          "x": 52.5,
+          "y": 13
+        }
+      ],
+      "zones": [
+        {
+          "id": "cs-z1",
+          "x": 67,
+          "y": 24,
+          "r": 5.5,
+          "label": "Cannon"
+        }
+      ],
+      "paths": [
+        {
+          "id": "cs-p1",
+          "points": [
+            {
+              "x": 34,
+              "y": 14
+            },
+            {
+              "x": 52.5,
+              "y": 13
+            },
+            {
+              "x": 67,
+              "y": 24
+            }
+          ],
+          "kind": "cue",
+          "step": 1
+        },
+        {
+          "id": "cs-p2",
+          "points": [
+            {
+              "x": 56,
+              "y": 12
+            },
+            {
+              "x": 97.5,
+              "y": 2.5
+            }
+          ],
+          "kind": "shot"
+        }
+      ],
+      "english": {
+        "x": 0,
+        "y": -0.25,
+        "speed": 3
+      },
+      "createdAt": "2026-10-05T10:00:00.000Z"
+    }
+  ]
+}
