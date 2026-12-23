@@ -1,0 +1,161 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "template": false,
+  "name": "15-Ball Full Clearance",
+  "description": "Reusable ruleset for both the 15-Ball Full-Clear Continuous rack drill and the Straight Line Drill. Uses finalBallMode: 'advance-rack-level' so potting the 15th ball automatically advances to the next rack/level until you miss or finish manually.",
+  "rules": {
+    "enabled": true,
+    "tableSyncMode": "diagram",
+    "respotMode": "original-slot",
+    "initialBallInHand": false,
+    "allowNegativeScore": false,
+    "startingLives": 0,
+    "finalBallMode": "advance-rack-level",
+    "endConditions": {
+      "clearAllBalls": true,
+      "targetPoints": null,
+      "maxAttempts": null,
+      "allowManualFinish": true
+    },
+    "buttons": [
+      {
+        "id": "btn-15b-pot-red",
+        "label": "Red (+1)",
+        "tone": "crimson",
+        "shortcut": "1",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-15b-pot-red",
+            "conditions": [
+              {
+                "id": "c-15b-pr-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-15b-pr-pot",
+                "type": "pot-color",
+                "color": "red"
+              },
+              {
+                "id": "a-15b-pr-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-15b-pr-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-15b-pot-yellow",
+        "label": "Yellow (+1)",
+        "tone": "brass",
+        "shortcut": "2",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-15b-pot-yellow",
+            "conditions": [
+              {
+                "id": "c-15b-py-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-15b-py-pot",
+                "type": "pot-color",
+                "color": "yellow"
+              },
+              {
+                "id": "a-15b-py-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-15b-py-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-15b-pot-black",
+        "label": "Black (+1)",
+        "tone": "slate",
+        "shortcut": "3",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-15b-pot-black",
+            "conditions": [
+              {
+                "id": "c-15b-pb-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-15b-pb-pot",
+                "type": "pot-color",
+                "color": "black"
+              },
+              {
+                "id": "a-15b-pb-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-15b-pb-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-15b-miss",
+        "label": "Miss",
+        "tone": "slate",
+        "shortcut": "m",
+        "countsAsAttempt": true,
+        "countsAsMade": false,
+        "rules": [
+          {
+            "id": "r-15b-miss",
+            "conditions": [
+              {
+                "id": "c-15b-m-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-15b-m-stk",
+                "type": "reset-streak"
+              },
+              {
+                "id": "a-15b-m-end",
+                "type": "end-round"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

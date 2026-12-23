@@ -1,0 +1,161 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "template": false,
+  "name": "Straight Line Drill (15-Ball)",
+  "description": "15-ball clearance ruleset for the Straight Line Drill. Pot reds, yellows, and black (+1 each) in any order; uses finalBallMode: 'advance-rack-level' with canPotFinalBall: true on all pot buttons.",
+  "rules": {
+    "enabled": true,
+    "tableSyncMode": "diagram",
+    "respotMode": "original-slot",
+    "initialBallInHand": false,
+    "allowNegativeScore": false,
+    "startingLives": 0,
+    "finalBallMode": "advance-rack-level",
+    "endConditions": {
+      "clearAllBalls": true,
+      "targetPoints": null,
+      "maxAttempts": null,
+      "allowManualFinish": true
+    },
+    "buttons": [
+      {
+        "id": "btn-sld-pot-red",
+        "label": "Red (+1)",
+        "tone": "crimson",
+        "shortcut": "1",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-sld-pot-red",
+            "conditions": [
+              {
+                "id": "c-sld-pr-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-sld-pr-pot",
+                "type": "pot-color",
+                "color": "red"
+              },
+              {
+                "id": "a-sld-pr-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-sld-pr-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-sld-pot-yellow",
+        "label": "Yellow (+1)",
+        "tone": "brass",
+        "shortcut": "2",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-sld-pot-yellow",
+            "conditions": [
+              {
+                "id": "c-sld-py-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-sld-py-pot",
+                "type": "pot-color",
+                "color": "yellow"
+              },
+              {
+                "id": "a-sld-py-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-sld-py-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-sld-pot-black",
+        "label": "Black (+1)",
+        "tone": "slate",
+        "shortcut": "3",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-sld-pot-black",
+            "conditions": [
+              {
+                "id": "c-sld-pb-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-sld-pb-pot",
+                "type": "pot-color",
+                "color": "black"
+              },
+              {
+                "id": "a-sld-pb-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-sld-pb-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-sld-miss",
+        "label": "Miss",
+        "tone": "slate",
+        "shortcut": "m",
+        "countsAsAttempt": true,
+        "countsAsMade": false,
+        "rules": [
+          {
+            "id": "r-sld-miss",
+            "conditions": [
+              {
+                "id": "c-sld-m-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-sld-m-stk",
+                "type": "reset-streak"
+              },
+              {
+                "id": "a-sld-m-end",
+                "type": "end-round"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

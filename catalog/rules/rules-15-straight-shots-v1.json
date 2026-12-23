@@ -1,0 +1,81 @@
+{
+  "format": "chalkies-custom-rules",
+  "version": 1,
+  "template": false,
+  "name": "15 Straight Shots (Clearance + Two-Phase)",
+  "description": "Two-phase 15-shot straight potting drill. Phase 1 records pots out of 15; Phase 2 continues in the same round until all 15 pots are completed (total shots = 15 + extra shots taken to pot misses). Uses finalBallMode: 'none' and maxAttempts: 15 (ignored by multi-metric runner).",
+  "rules": {
+    "enabled": true,
+    "tableSyncMode": "counters",
+    "respotMode": "original-slot",
+    "initialBallInHand": false,
+    "allowNegativeScore": false,
+    "startingLives": 0,
+    "finalBallMode": "none",
+    "endConditions": {
+      "clearAllBalls": false,
+      "targetPoints": null,
+      "maxAttempts": 15,
+      "allowManualFinish": true
+    },
+    "buttons": [
+      {
+        "id": "btn-15ss-pot",
+        "label": "Pot (+1)",
+        "tone": "emerald",
+        "shortcut": "1",
+        "countsAsAttempt": true,
+        "countsAsMade": true,
+        "canPotFinalBall": true,
+        "rules": [
+          {
+            "id": "r-15ss-pot",
+            "conditions": [
+              {
+                "id": "c-15ss-p-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-15ss-p-pts",
+                "type": "adjust-score",
+                "value": 1
+              },
+              {
+                "id": "a-15ss-p-stk",
+                "type": "increment-streak"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "btn-15ss-miss",
+        "label": "Miss (0)",
+        "tone": "crimson",
+        "shortcut": "m",
+        "countsAsAttempt": true,
+        "countsAsMade": false,
+        "canPotFinalBall": false,
+        "rules": [
+          {
+            "id": "r-15ss-miss",
+            "conditions": [
+              {
+                "id": "c-15ss-m-1",
+                "type": "always"
+              }
+            ],
+            "actions": [
+              {
+                "id": "a-15ss-m-stk",
+                "type": "reset-streak"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

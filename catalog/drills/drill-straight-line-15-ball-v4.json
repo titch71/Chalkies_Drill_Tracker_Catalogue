@@ -1,0 +1,317 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "template": false,
+  "drill": {
+    "name": "Straight Line Drill (15-Ball)",
+    "category": "Clearance & Pattern",
+    "difficulty": "Intermediate",
+    "scoringMode": "clearance",
+    "targetAttempts": 15,
+    "parSuccessRate": 70,
+    "description": "Snooker-style line drill with the black on the center spot (x=50), reds extending toward the foot rail, and yellows toward the baulk rail. Clear the line (+1 per ball); the black can be potted at any time and advances to the next rack on the final pot.",
+    "coachingTips": [
+      "Clear all reds and yellows first where possible, keeping the black available if needed.",
+      "Focus on staying on the correct side of the line for easy angle transitions.",
+      "Use small stun and draw strokes to keep the cue ball under tight control."
+    ],
+    "balls": [
+      {
+        "id": "cue",
+        "number": 0,
+        "x": 20.0,
+        "y": 38.0
+      },
+      {
+        "id": "y7",
+        "number": 15,
+        "x": 9.0,
+        "y": 25.0
+      },
+      {
+        "id": "y6",
+        "number": 14,
+        "x": 14.5,
+        "y": 25.0
+      },
+      {
+        "id": "y5",
+        "number": 13,
+        "x": 20.0,
+        "y": 25.0
+      },
+      {
+        "id": "y4",
+        "number": 12,
+        "x": 25.5,
+        "y": 25.0
+      },
+      {
+        "id": "y3",
+        "number": 11,
+        "x": 31.0,
+        "y": 25.0
+      },
+      {
+        "id": "y2",
+        "number": 10,
+        "x": 36.5,
+        "y": 25.0
+      },
+      {
+        "id": "y1",
+        "number": 9,
+        "x": 42.0,
+        "y": 25.0
+      },
+      {
+        "id": "b8",
+        "number": 8,
+        "x": 50.0,
+        "y": 25.0
+      },
+      {
+        "id": "r1",
+        "number": 1,
+        "x": 58.0,
+        "y": 25.0
+      },
+      {
+        "id": "r2",
+        "number": 2,
+        "x": 63.5,
+        "y": 25.0
+      },
+      {
+        "id": "r3",
+        "number": 3,
+        "x": 69.0,
+        "y": 25.0
+      },
+      {
+        "id": "r4",
+        "number": 4,
+        "x": 74.5,
+        "y": 25.0
+      },
+      {
+        "id": "r5",
+        "number": 5,
+        "x": 80.0,
+        "y": 25.0
+      },
+      {
+        "id": "r6",
+        "number": 6,
+        "x": 85.5,
+        "y": 25.0
+      },
+      {
+        "id": "r7",
+        "number": 7,
+        "x": 91.0,
+        "y": 25.0
+      }
+    ],
+    "ghostBalls": [],
+    "zones": [],
+    "paths": [],
+    "english": {
+      "x": 0,
+      "y": 0,
+      "speed": 3
+    },
+    "modules": {
+      "scoring": {
+        "mode": "clearance",
+        "potPoints": 1,
+        "zoneBonusPoints": 0,
+        "missPenalty": 0,
+        "targetPoints": 15,
+        "startingLives": 0
+      },
+      "progression": {
+        "enabled": false,
+        "advanceBy": "streak",
+        "threshold": 15,
+        "resetOnMiss": false,
+        "levels": [
+          {
+            "id": "lvl-1",
+            "name": "Rack 1",
+            "targetReps": 15,
+            "zoneScale": 1.0,
+            "cueNote": "Clear the line and finish cleanly to advance the rack."
+          }
+        ]
+      },
+      "repSchedule": {
+        "enabled": false,
+        "repsPerSet": 15,
+        "totalSets": 1,
+        "mirrorAlternateSets": false
+      },
+      "constraints": {
+        "placementRule": "ball-in-hand",
+        "shotClockSeconds": 0
+      },
+      "customRules": {
+        "enabled": true,
+        "tableSyncMode": "diagram",
+        "respotMode": "original-slot",
+        "initialBallInHand": false,
+        "allowNegativeScore": false,
+        "startingLives": 0,
+        "finalBallMode": "advance-rack-level",
+        "endConditions": {
+          "clearAllBalls": true,
+          "targetPoints": null,
+          "maxAttempts": null,
+          "allowManualFinish": true
+        },
+        "buttons": [
+          {
+            "id": "btn-sld-pot-red",
+            "label": "Red (+1)",
+            "tone": "crimson",
+            "shortcut": "1",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": true,
+            "rules": [
+              {
+                "id": "r-sld-pot-red",
+                "conditions": [
+                  {
+                    "id": "c-sld-pr-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-sld-pr-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-sld-pr-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-sld-pr-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-sld-pot-yellow",
+            "label": "Yellow (+1)",
+            "tone": "brass",
+            "shortcut": "2",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": true,
+            "rules": [
+              {
+                "id": "r-sld-pot-yellow",
+                "conditions": [
+                  {
+                    "id": "c-sld-py-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-sld-py-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-sld-py-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-sld-py-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-sld-pot-black",
+            "label": "Black (+1)",
+            "tone": "slate",
+            "shortcut": "3",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": true,
+            "rules": [
+              {
+                "id": "r-sld-pot-black",
+                "conditions": [
+                  {
+                    "id": "c-sld-pb-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-sld-pb-pot",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "a-sld-pb-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-sld-pb-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-sld-miss",
+            "label": "Miss",
+            "tone": "slate",
+            "shortcut": "m",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "rules": [
+              {
+                "id": "r-sld-miss",
+                "conditions": [
+                  {
+                    "id": "c-sld-m-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-sld-m-stk",
+                    "type": "reset-streak"
+                  },
+                  {
+                    "id": "a-sld-m-end",
+                    "type": "end-round"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "rounds": {
+        "scheduled": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "template": false,
+  "drill": {
+    "name": "14.1 Straight Pool (Practice)",
+    "category": "Clearance & Pattern",
+    "difficulty": "Intermediate",
+    "scoringMode": "clearance",
+    "targetAttempts": 14,
+    "parSuccessRate": 70,
+    "description": "Practice variant with free break. Zero-point removals (Remove Red/Yellow/Black) take balls off the table without scoring or recording attempts. Pot or remove 14 balls, then use 'Next Rack (14 Cleared)' on the last ball.",
+    "coachingTips": [
+      "Use Remove Red/Yellow/Black (0) for any balls that drop off the break so they count toward the 14 cleared without inflating score or stats.",
+      "Next Rack (14 Cleared) unlocks once exactly 1 object ball remains."
+    ],
+    "balls": [
+      {
+        "id": "cue",
+        "number": 0,
+        "x": 20.0,
+        "y": 25.0
+      },
+      {
+        "id": "r1",
+        "number": 1,
+        "x": 75.0,
+        "y": 25.0
+      },
+      {
+        "id": "y1",
+        "number": 9,
+        "x": 78.2,
+        "y": 23.2
+      },
+      {
+        "id": "r2",
+        "number": 2,
+        "x": 78.2,
+        "y": 26.8
+      },
+      {
+        "id": "r3",
+        "number": 3,
+        "x": 81.4,
+        "y": 21.4
+      },
+      {
+        "id": "b8",
+        "number": 8,
+        "x": 81.4,
+        "y": 25.0
+      },
+      {
+        "id": "y2",
+        "number": 10,
+        "x": 81.4,
+        "y": 28.6
+      },
+      {
+        "id": "y3",
+        "number": 11,
+        "x": 84.6,
+        "y": 19.6
+      },
+      {
+        "id": "r4",
+        "number": 4,
+        "x": 84.6,
+        "y": 23.2
+      },
+      {
+        "id": "y4",
+        "number": 12,
+        "x": 84.6,
+        "y": 26.8
+      },
+      {
+        "id": "r5",
+        "number": 5,
+        "x": 84.6,
+        "y": 30.4
+      },
+      {
+        "id": "r6",
+        "number": 6,
+        "x": 87.8,
+        "y": 17.8
+      },
+      {
+        "id": "y5",
+        "number": 13,
+        "x": 87.8,
+        "y": 21.4
+      },
+      {
+        "id": "r7",
+        "number": 7,
+        "x": 87.8,
+        "y": 25.0
+      },
+      {
+        "id": "y6",
+        "number": 14,
+        "x": 87.8,
+        "y": 28.6
+      },
+      {
+        "id": "y7",
+        "number": 15,
+        "x": 87.8,
+        "y": 32.2
+      }
+    ],
+    "ghostBalls": [],
+    "zones": [],
+    "paths": [],
+    "english": {
+      "x": 0,
+      "y": 0,
+      "speed": 3
+    },
+    "modules": {
+      "scoring": {
+        "mode": "clearance",
+        "potPoints": 1,
+        "zoneBonusPoints": 0,
+        "missPenalty": 0,
+        "targetPoints": 14,
+        "startingLives": 0
+      },
+      "progression": {
+        "enabled": false,
+        "advanceBy": "streak",
+        "threshold": 14,
+        "resetOnMiss": false,
+        "levels": [
+          {
+            "id": "lvl-1",
+            "name": "Rack 1",
+            "targetReps": 14,
+            "zoneScale": 1.0,
+            "cueNote": "Clear 14 balls, leave 1 break ball, then advance the rack."
+          }
+        ]
+      },
+      "repSchedule": {
+        "enabled": false,
+        "repsPerSet": 14,
+        "totalSets": 1,
+        "mirrorAlternateSets": false
+      },
+      "constraints": {
+        "placementRule": "ball-in-hand",
+        "shotClockSeconds": 0
+      },
+      "customRules": {
+        "enabled": true,
+        "tableSyncMode": "diagram",
+        "respotMode": "original-slot",
+        "initialBallInHand": false,
+        "allowNegativeScore": false,
+        "startingLives": 0,
+        "finalBallMode": "leave-one",
+        "endConditions": {
+          "clearAllBalls": false,
+          "targetPoints": null,
+          "maxAttempts": null,
+          "allowManualFinish": true
+        },
+        "buttons": [
+          {
+            "id": "btn-141-pot-red",
+            "label": "Red (+1)",
+            "tone": "crimson",
+            "shortcut": "1",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-141-pot-red",
+                "conditions": [
+                  {
+                    "id": "c-141-pr-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-pr-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-141-pr-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-141-pr-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-pot-yellow",
+            "label": "Yellow (+1)",
+            "tone": "brass",
+            "shortcut": "2",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-141-pot-yellow",
+                "conditions": [
+                  {
+                    "id": "c-141-py-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-py-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-141-py-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-141-py-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-pot-black",
+            "label": "Black (+1)",
+            "tone": "slate",
+            "shortcut": "3",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-141-pot-black",
+                "conditions": [
+                  {
+                    "id": "c-141-pb-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-pb-pot",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "a-141-pb-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-141-pb-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-rem-red",
+            "label": "Remove Red (0)",
+            "tone": "crimson",
+            "shortcut": "4",
+            "countsAsAttempt": false,
+            "countsAsMade": false,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-141-rem-red",
+                "conditions": [
+                  {
+                    "id": "c-141-rr-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-rr-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-141-rr-pts",
+                    "type": "adjust-score",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-rem-yellow",
+            "label": "Remove Yellow (0)",
+            "tone": "brass",
+            "shortcut": "5",
+            "countsAsAttempt": false,
+            "countsAsMade": false,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-141-rem-yellow",
+                "conditions": [
+                  {
+                    "id": "c-141-ry-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-ry-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-141-ry-pts",
+                    "type": "adjust-score",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-rem-black",
+            "label": "Remove Black (0)",
+            "tone": "slate",
+            "shortcut": "6",
+            "countsAsAttempt": false,
+            "countsAsMade": false,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-141-rem-black",
+                "conditions": [
+                  {
+                    "id": "c-141-rb-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-rb-pot",
+                    "type": "pot-color",
+                    "color": "black"
+                  },
+                  {
+                    "id": "a-141-rb-pts",
+                    "type": "adjust-score",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-next-rack",
+            "label": "Next Rack (14 Cleared)",
+            "tone": "emerald",
+            "shortcut": "n",
+            "countsAsAttempt": false,
+            "countsAsMade": false,
+            "requiresOneBallRemaining": true,
+            "rules": [
+              {
+                "id": "r-141-next-rack",
+                "conditions": [
+                  {
+                    "id": "c-141-nr-balls",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 1
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-nr-adv",
+                    "type": "advance-rack-level"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-141-miss",
+            "label": "Miss",
+            "tone": "slate",
+            "shortcut": "m",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "rules": [
+              {
+                "id": "r-141-miss",
+                "conditions": [
+                  {
+                    "id": "c-141-m-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-141-m-stk",
+                    "type": "reset-streak"
+                  },
+                  {
+                    "id": "a-141-m-end",
+                    "type": "end-round"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "rounds": {
+        "scheduled": 1
+      }
+    }
+  }
+}

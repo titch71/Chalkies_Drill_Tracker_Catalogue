@@ -1,0 +1,201 @@
+{
+  "format": "chalkies-drills",
+  "version": 1,
+  "template": false,
+  "drill": {
+    "name": "15 Straight Shots",
+    "category": "Potting & Cut Shots",
+    "difficulty": "Intermediate",
+    "scoringMode": "clearance",
+    "targetAttempts": 15,
+    "parSuccessRate": 70,
+    "description": "Two-phase 15-shot straight potting drill. Attempt 15 straight shots in Phase 1 (e.g. 12/15), then continue in Phase 2 within the same round until all 15 pots are completed (total shots = 15 + shots needed to pot misses).",
+    "coachingTips": [
+      "Treat Phase 1 as a clean 15-ball test, then stay locked in during Phase 2 to clear the remaining misses in as few extra shots as possible.",
+      "Keep cue delivery straight with a consistent pause at the back of the stroke."
+    ],
+    "balls": [
+      {
+        "id": "cue",
+        "number": 0,
+        "x": 20.0,
+        "y": 25.0
+      },
+      {
+        "id": "obj-1",
+        "number": 1,
+        "x": 65.0,
+        "y": 25.0
+      }
+    ],
+    "ghostBalls": [],
+    "zones": [
+      {
+        "id": "pocket-tr",
+        "x": 100.0,
+        "y": 0.0,
+        "r": 4.0,
+        "label": "Target Pocket"
+      }
+    ],
+    "paths": [
+      {
+        "id": "shot-1",
+        "kind": "shot",
+        "points": [
+          {
+            "x": 65.0,
+            "y": 25.0
+          },
+          {
+            "x": 100.0,
+            "y": 0.0
+          }
+        ]
+      }
+    ],
+    "english": {
+      "x": 0,
+      "y": 0,
+      "speed": 2
+    },
+    "modules": {
+      "scoring": {
+        "mode": "clearance",
+        "potPoints": 1,
+        "zoneBonusPoints": 0,
+        "missPenalty": 0,
+        "targetPoints": 15,
+        "startingLives": 0
+      },
+      "progression": {
+        "enabled": false,
+        "advanceBy": "streak",
+        "threshold": 5,
+        "resetOnMiss": false,
+        "levels": []
+      },
+      "repSchedule": {
+        "enabled": false,
+        "repsPerSet": 15,
+        "totalSets": 1,
+        "mirrorAlternateSets": false
+      },
+      "constraints": {
+        "placementRule": "fixed",
+        "shotClockSeconds": 0
+      },
+      "customRules": {
+        "enabled": true,
+        "tableSyncMode": "counters",
+        "respotMode": "original-slot",
+        "initialBallInHand": false,
+        "allowNegativeScore": false,
+        "startingLives": 0,
+        "finalBallMode": "none",
+        "endConditions": {
+          "clearAllBalls": false,
+          "targetPoints": null,
+          "maxAttempts": 15,
+          "allowManualFinish": true
+        },
+        "buttons": [
+          {
+            "id": "btn-15ss-pot",
+            "label": "Pot (+1)",
+            "tone": "emerald",
+            "shortcut": "1",
+            "countsAsAttempt": true,
+            "countsAsMade": true,
+            "canPotFinalBall": true,
+            "rules": [
+              {
+                "id": "r-15ss-pot",
+                "conditions": [
+                  {
+                    "id": "c-15ss-p-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-15ss-p-pts",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-15ss-p-stk",
+                    "type": "increment-streak"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "btn-15ss-miss",
+            "label": "Miss (0)",
+            "tone": "crimson",
+            "shortcut": "m",
+            "countsAsAttempt": true,
+            "countsAsMade": false,
+            "canPotFinalBall": false,
+            "rules": [
+              {
+                "id": "r-15ss-miss",
+                "conditions": [
+                  {
+                    "id": "c-15ss-m-1",
+                    "type": "always"
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-15ss-m-stk",
+                    "type": "reset-streak"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "rounds": {
+        "scheduled": 1
+      },
+      "phases": {
+        "enabled": true,
+        "phase1Attempts": 15,
+        "targetPots": 15
+      },
+      "metrics": {
+        "primary": "phase1Score",
+        "secondary": [
+          "totalShotsToClear",
+          "phase2Shots"
+        ],
+        "tracked": [
+          "phase1Score",
+          "totalShotsToClear",
+          "phase2Shots"
+        ],
+        "definitions": {
+          "phase1Score": {
+            "label": "Phase 1 score",
+            "direction": "higher",
+            "scope": "round-1"
+          },
+          "totalShotsToClear": {
+            "label": "Total shots to clear",
+            "direction": "lower",
+            "scope": "any-round"
+          },
+          "phase2Shots": {
+            "label": "Phase 2 shots",
+            "direction": "lower",
+            "scope": "any-round"
+          }
+        }
+      }
+    }
+  }
+}
