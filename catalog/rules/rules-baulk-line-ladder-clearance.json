@@ -780,2862 +780,3234 @@
             "countsAsMade": true,
             "rules": [
               {
-                "id": "r-yellow-s1",
+                "id": "r-l1-pot-1",
                 "conditions": [
                   {
-                    "id": "c-yellow-s1",
-                    "type": "streak",
+                    "id": "c-l1-pot-1-level",
+                    "type": "rack-level",
                     "comparison": "equal",
                     "value": 1
                   },
                   {
-                    "id": "c-yellow-col-s1",
-                    "type": "color-remaining",
-                    "color": "yellow"
+                    "id": "c-l1-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
                   }
                 ],
                 "actions": [
                   {
-                    "id": "a-yellow-pot-s1",
+                    "id": "a-l1-pot-1-pot",
                     "type": "pot-color",
-                    "color": "yellow"
+                    "color": "red"
                   },
                   {
-                    "id": "a-yellow-pts-s1",
+                    "id": "a-l1-pot-1-points",
                     "type": "adjust-score",
                     "value": 1
                   },
                   {
-                    "id": "a-yellow-stk-s1",
+                    "id": "a-l1-pot-1-streak",
                     "type": "increment-streak"
                   }
                 ],
                 "stopAfterMatch": true
               },
               {
-                "id": "r-yellow-s3",
+                "id": "r-l1-pot-2",
                 "conditions": [
                   {
-                    "id": "c-yellow-s3",
-                    "type": "streak",
+                    "id": "c-l1-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 1
+                  },
+                  {
+                    "id": "c-l1-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l1-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l1-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l1-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l1-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l1-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 1
+                  },
+                  {
+                    "id": "c-l1-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l1-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l1-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l1-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l1-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l1-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 1
+                  },
+                  {
+                    "id": "c-l1-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l1-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l1-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l1-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l1-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l1-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 1
+                  },
+                  {
+                    "id": "c-l1-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l1-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l1-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l1-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l2-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l2-pot-1-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 2
+                  },
+                  {
+                    "id": "c-l2-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l2-pot-1-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l2-pot-1-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l2-pot-1-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l2-pot-2",
+                "conditions": [
+                  {
+                    "id": "c-l2-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 2
+                  },
+                  {
+                    "id": "c-l2-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l2-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l2-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l2-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l2-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l2-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 2
+                  },
+                  {
+                    "id": "c-l2-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l2-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l2-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l2-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l2-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l2-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 2
+                  },
+                  {
+                    "id": "c-l2-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l2-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l2-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l2-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l2-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l2-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 2
+                  },
+                  {
+                    "id": "c-l2-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l2-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l2-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l2-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l2-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l2-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 2
+                  },
+                  {
+                    "id": "c-l2-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l2-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l2-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l2-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l3-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l3-pot-1-level",
+                    "type": "rack-level",
                     "comparison": "equal",
                     "value": 3
                   },
                   {
-                    "id": "c-yellow-col-s3",
-                    "type": "color-remaining",
-                    "color": "yellow"
+                    "id": "c-l3-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
                   }
                 ],
                 "actions": [
                   {
-                    "id": "a-yellow-pot-s3",
+                    "id": "a-l3-pot-1-pot",
                     "type": "pot-color",
-                    "color": "yellow"
+                    "color": "red"
                   },
                   {
-                    "id": "a-yellow-pts-s3",
+                    "id": "a-l3-pot-1-points",
                     "type": "adjust-score",
                     "value": 1
                   },
                   {
-                    "id": "a-yellow-stk-s3",
+                    "id": "a-l3-pot-1-streak",
                     "type": "increment-streak"
                   }
                 ],
                 "stopAfterMatch": true
               },
               {
-                "id": "r-yellow-s7",
+                "id": "r-l3-pot-2",
                 "conditions": [
                   {
-                    "id": "c-yellow-s7",
-                    "type": "streak",
+                    "id": "c-l3-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 3
+                  },
+                  {
+                    "id": "c-l3-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l3-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l3-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l3-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l3-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l3-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 3
+                  },
+                  {
+                    "id": "c-l3-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l3-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l3-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l3-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l3-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l3-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 3
+                  },
+                  {
+                    "id": "c-l3-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l3-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l3-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l3-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l3-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l3-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 3
+                  },
+                  {
+                    "id": "c-l3-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l3-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l3-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l3-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l3-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l3-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 3
+                  },
+                  {
+                    "id": "c-l3-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l3-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l3-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l3-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l3-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l3-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 3
+                  },
+                  {
+                    "id": "c-l3-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l3-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l3-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l3-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-1-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-1-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l4-pot-1-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-1-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-2",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l4-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l4-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l4-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l4-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l4-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l4-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l4-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l4-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 4
+                  },
+                  {
+                    "id": "c-l4-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l4-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l4-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l4-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-1-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 10
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-1-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l5-pot-1-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-1-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-2",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l5-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l5-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l5-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l5-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l5-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l5-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l5-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l5-pot-9",
+                "conditions": [
+                  {
+                    "id": "c-l5-pot-9-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 5
+                  },
+                  {
+                    "id": "c-l5-pot-9-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l5-pot-9-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l5-pot-9-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l5-pot-9-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-1-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 11
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-1-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l6-pot-1-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-1-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-2",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 10
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l6-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l6-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l6-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l6-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l6-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l6-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l6-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-9",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-9-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-9-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-9-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l6-pot-9-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-9-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l6-pot-10",
+                "conditions": [
+                  {
+                    "id": "c-l6-pot-10-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 6
+                  },
+                  {
+                    "id": "c-l6-pot-10-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l6-pot-10-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l6-pot-10-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l6-pot-10-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-1-level",
+                    "type": "rack-level",
                     "comparison": "equal",
                     "value": 7
                   },
                   {
-                    "id": "c-yellow-col-s7",
-                    "type": "color-remaining",
-                    "color": "yellow"
+                    "id": "c-l7-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 12
                   }
                 ],
                 "actions": [
                   {
-                    "id": "a-yellow-pot-s7",
+                    "id": "a-l7-pot-1-pot",
                     "type": "pot-color",
-                    "color": "yellow"
+                    "color": "red"
                   },
                   {
-                    "id": "a-yellow-pts-s7",
+                    "id": "a-l7-pot-1-points",
                     "type": "adjust-score",
                     "value": 1
                   },
                   {
-                    "id": "a-yellow-stk-s7",
+                    "id": "a-l7-pot-1-streak",
                     "type": "increment-streak"
                   }
                 ],
                 "stopAfterMatch": true
               },
               {
-                "id": "r-yellow-s9",
+                "id": "r-l7-pot-2",
                 "conditions": [
                   {
-                    "id": "c-yellow-s9",
-                    "type": "streak",
+                    "id": "c-l7-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 11
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l7-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 10
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l7-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l7-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l7-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l7-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l7-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l7-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-9",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-9-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-9-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-9-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l7-pot-9-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-9-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-10",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-10-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-10-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-10-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l7-pot-10-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-10-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l7-pot-11",
+                "conditions": [
+                  {
+                    "id": "c-l7-pot-11-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 7
+                  },
+                  {
+                    "id": "c-l7-pot-11-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l7-pot-11-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l7-pot-11-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l7-pot-11-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-1-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 13
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-1-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-1-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-1-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-2",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 12
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l8-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 11
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 10
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l8-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l8-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-9",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-9-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-9-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-9-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l8-pot-9-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-9-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-10",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-10-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-10-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-10-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-10-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-10-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-11",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-11-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-11-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-11-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l8-pot-11-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-11-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l8-pot-12",
+                "conditions": [
+                  {
+                    "id": "c-l8-pot-12-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 8
+                  },
+                  {
+                    "id": "c-l8-pot-12-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l8-pot-12-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l8-pot-12-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l8-pot-12-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-1-level",
+                    "type": "rack-level",
                     "comparison": "equal",
                     "value": 9
                   },
                   {
-                    "id": "c-yellow-col-s9",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s9",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s9",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s9",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s11",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s11",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 11
-                  },
-                  {
-                    "id": "c-yellow-col-s11",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s11",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s11",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s11",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s14",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s14",
-                    "type": "streak",
+                    "id": "c-l9-pot-1-remaining",
+                    "type": "balls-remaining",
                     "comparison": "equal",
                     "value": 14
-                  },
-                  {
-                    "id": "c-yellow-col-s14",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s14",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s14",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s14",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s16",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s16",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 16
-                  },
-                  {
-                    "id": "c-yellow-col-s16",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s16",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s16",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s16",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s18",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s18",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 18
-                  },
-                  {
-                    "id": "c-yellow-col-s18",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s18",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s18",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s18",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s22",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s22",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 22
-                  },
-                  {
-                    "id": "c-yellow-col-s22",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s22",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s22",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s22",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s24",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s24",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 24
-                  },
-                  {
-                    "id": "c-yellow-col-s24",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s24",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s24",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s24",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s26",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s26",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 26
-                  },
-                  {
-                    "id": "c-yellow-col-s26",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s26",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s26",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s26",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s28",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s28",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 28
-                  },
-                  {
-                    "id": "c-yellow-col-s28",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s28",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s28",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s28",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s31",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s31",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 31
-                  },
-                  {
-                    "id": "c-yellow-col-s31",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s31",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s31",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s31",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s33",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s33",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 33
-                  },
-                  {
-                    "id": "c-yellow-col-s33",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s33",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s33",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s33",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s35",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s35",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 35
-                  },
-                  {
-                    "id": "c-yellow-col-s35",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s35",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s35",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s35",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s37",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s37",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 37
-                  },
-                  {
-                    "id": "c-yellow-col-s37",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s37",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s37",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s37",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s42",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s42",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 42
-                  },
-                  {
-                    "id": "c-yellow-col-s42",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s42",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s42",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s42",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s44",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s44",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 44
-                  },
-                  {
-                    "id": "c-yellow-col-s44",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s44",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s44",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s44",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s46",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s46",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 46
-                  },
-                  {
-                    "id": "c-yellow-col-s46",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s46",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s46",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s46",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s48",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s48",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 48
-                  },
-                  {
-                    "id": "c-yellow-col-s48",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s48",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s48",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s48",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s52",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s52",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 52
-                  },
-                  {
-                    "id": "c-yellow-col-s52",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s52",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s52",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s52",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s54",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s54",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 54
-                  },
-                  {
-                    "id": "c-yellow-col-s54",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s54",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s54",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s54",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s56",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s56",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 56
-                  },
-                  {
-                    "id": "c-yellow-col-s56",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s56",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s56",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s56",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s58",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s58",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 58
-                  },
-                  {
-                    "id": "c-yellow-col-s58",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s58",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s58",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s58",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s60",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s60",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 60
-                  },
-                  {
-                    "id": "c-yellow-col-s60",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s60",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s60",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s60",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s64",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s64",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 64
-                  },
-                  {
-                    "id": "c-yellow-col-s64",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s64",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s64",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s64",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s67",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s67",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 67
-                  },
-                  {
-                    "id": "c-yellow-col-s67",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s67",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s67",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s67",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s69",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s69",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 69
-                  },
-                  {
-                    "id": "c-yellow-col-s69",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s69",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s69",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s69",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s71",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s71",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 71
-                  },
-                  {
-                    "id": "c-yellow-col-s71",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s71",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s71",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s71",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s73",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s73",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 73
-                  },
-                  {
-                    "id": "c-yellow-col-s73",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s73",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s73",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s73",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s77",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s77",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 77
-                  },
-                  {
-                    "id": "c-yellow-col-s77",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s77",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s77",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s77",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s79",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s79",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 79
-                  },
-                  {
-                    "id": "c-yellow-col-s79",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s79",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s79",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s79",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s81",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s81",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 81
-                  },
-                  {
-                    "id": "c-yellow-col-s81",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s81",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s81",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s81",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s83",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s83",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 83
-                  },
-                  {
-                    "id": "c-yellow-col-s83",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s83",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s83",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s83",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s85",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s85",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 85
-                  },
-                  {
-                    "id": "c-yellow-col-s85",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s85",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s85",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s85",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s87",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s87",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 87
-                  },
-                  {
-                    "id": "c-yellow-col-s87",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s87",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s87",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s87",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s91",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s91",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 91
-                  },
-                  {
-                    "id": "c-yellow-col-s91",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s91",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s91",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s91",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s93",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s93",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 93
-                  },
-                  {
-                    "id": "c-yellow-col-s93",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s93",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s93",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s93",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s94",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s94",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 94
-                  },
-                  {
-                    "id": "c-yellow-col-s94",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s94",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s94",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s94",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s96",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s96",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 96
-                  },
-                  {
-                    "id": "c-yellow-col-s96",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s96",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s96",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s96",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s98",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s98",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 98
-                  },
-                  {
-                    "id": "c-yellow-col-s98",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s98",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s98",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s98",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s100",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s100",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 100
-                  },
-                  {
-                    "id": "c-yellow-col-s100",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s100",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s100",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s100",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s102",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s102",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 102
-                  },
-                  {
-                    "id": "c-yellow-col-s102",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s102",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s102",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s102",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s106",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s106",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 106
-                  },
-                  {
-                    "id": "c-yellow-col-s106",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s106",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s106",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s106",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s108",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s108",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 108
-                  },
-                  {
-                    "id": "c-yellow-col-s108",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s108",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s108",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s108",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s109",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s109",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 109
-                  },
-                  {
-                    "id": "c-yellow-col-s109",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s109",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s109",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s109",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s111",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s111",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 111
-                  },
-                  {
-                    "id": "c-yellow-col-s111",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s111",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s111",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s111",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s113",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s113",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 113
-                  },
-                  {
-                    "id": "c-yellow-col-s113",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s113",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s113",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s113",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s115",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s115",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 115
-                  },
-                  {
-                    "id": "c-yellow-col-s115",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s115",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s115",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s115",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s117",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s117",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 117
-                  },
-                  {
-                    "id": "c-yellow-col-s117",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s117",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s117",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s117",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s121",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s121",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 121
-                  },
-                  {
-                    "id": "c-yellow-col-s121",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s121",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s121",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s121",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s123",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s123",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 123
-                  },
-                  {
-                    "id": "c-yellow-col-s123",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s123",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s123",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s123",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s124",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s124",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 124
-                  },
-                  {
-                    "id": "c-yellow-col-s124",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s124",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s124",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s124",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s126",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s126",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 126
-                  },
-                  {
-                    "id": "c-yellow-col-s126",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s126",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s126",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s126",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s128",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s128",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 128
-                  },
-                  {
-                    "id": "c-yellow-col-s128",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s128",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s128",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s128",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s130",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s130",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 130
-                  },
-                  {
-                    "id": "c-yellow-col-s130",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s130",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s130",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s130",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s132",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s132",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 132
-                  },
-                  {
-                    "id": "c-yellow-col-s132",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s132",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s132",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s132",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s136",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s136",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 136
-                  },
-                  {
-                    "id": "c-yellow-col-s136",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s136",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s136",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s136",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s138",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s138",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 138
-                  },
-                  {
-                    "id": "c-yellow-col-s138",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s138",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s138",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s138",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s139",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s139",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 139
-                  },
-                  {
-                    "id": "c-yellow-col-s139",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s139",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s139",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s139",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s141",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s141",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 141
-                  },
-                  {
-                    "id": "c-yellow-col-s141",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s141",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s141",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s141",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s143",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s143",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 143
-                  },
-                  {
-                    "id": "c-yellow-col-s143",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s143",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s143",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s143",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s145",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s145",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 145
-                  },
-                  {
-                    "id": "c-yellow-col-s145",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s145",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s145",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s145",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s147",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s147",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 147
-                  },
-                  {
-                    "id": "c-yellow-col-s147",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s147",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s147",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s147",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s151",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s151",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 151
-                  },
-                  {
-                    "id": "c-yellow-col-s151",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s151",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s151",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s151",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s153",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s153",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 153
-                  },
-                  {
-                    "id": "c-yellow-col-s153",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s153",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s153",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s153",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s154",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s154",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 154
-                  },
-                  {
-                    "id": "c-yellow-col-s154",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s154",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s154",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s154",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s156",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s156",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 156
-                  },
-                  {
-                    "id": "c-yellow-col-s156",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s156",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s156",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s156",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s158",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s158",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 158
-                  },
-                  {
-                    "id": "c-yellow-col-s158",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s158",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s158",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s158",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s160",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s160",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 160
-                  },
-                  {
-                    "id": "c-yellow-col-s160",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s160",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s160",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s160",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s162",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s162",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 162
-                  },
-                  {
-                    "id": "c-yellow-col-s162",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s162",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s162",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s162",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s166",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s166",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 166
-                  },
-                  {
-                    "id": "c-yellow-col-s166",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s166",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s166",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s166",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s168",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s168",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 168
-                  },
-                  {
-                    "id": "c-yellow-col-s168",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s168",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s168",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s168",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s169",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s169",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 169
-                  },
-                  {
-                    "id": "c-yellow-col-s169",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s169",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s169",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s169",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s171",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s171",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 171
-                  },
-                  {
-                    "id": "c-yellow-col-s171",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s171",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s171",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s171",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s173",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s173",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 173
-                  },
-                  {
-                    "id": "c-yellow-col-s173",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s173",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s173",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s173",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s175",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s175",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 175
-                  },
-                  {
-                    "id": "c-yellow-col-s175",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s175",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s175",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s175",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s177",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s177",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 177
-                  },
-                  {
-                    "id": "c-yellow-col-s177",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s177",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s177",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s177",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s181",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s181",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 181
-                  },
-                  {
-                    "id": "c-yellow-col-s181",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s181",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s181",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s181",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s183",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s183",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 183
-                  },
-                  {
-                    "id": "c-yellow-col-s183",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s183",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s183",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s183",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s184",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s184",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 184
-                  },
-                  {
-                    "id": "c-yellow-col-s184",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s184",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s184",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s184",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s186",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s186",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 186
-                  },
-                  {
-                    "id": "c-yellow-col-s186",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s186",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s186",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s186",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s188",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s188",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 188
-                  },
-                  {
-                    "id": "c-yellow-col-s188",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s188",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s188",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s188",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s190",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s190",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 190
-                  },
-                  {
-                    "id": "c-yellow-col-s190",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s190",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s190",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s190",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-yellow-s192",
-                "conditions": [
-                  {
-                    "id": "c-yellow-s192",
-                    "type": "streak",
-                    "comparison": "equal",
-                    "value": 192
-                  },
-                  {
-                    "id": "c-yellow-col-s192",
-                    "type": "color-remaining",
-                    "color": "yellow"
-                  }
-                ],
-                "actions": [
-                  {
-                    "id": "a-yellow-pot-s192",
-                    "type": "pot-color",
-                    "color": "yellow"
-                  },
-                  {
-                    "id": "a-yellow-pts-s192",
-                    "type": "adjust-score",
-                    "value": 1
-                  },
-                  {
-                    "id": "a-yellow-stk-s192",
-                    "type": "increment-streak"
-                  }
-                ],
-                "stopAfterMatch": true
-              },
-              {
-                "id": "r-pot-red-default",
-                "conditions": [
-                  {
-                    "id": "c-red-rem",
-                    "type": "color-remaining",
-                    "color": "red"
                   }
                 ],
                 "actions": [
                   {
-                    "id": "a-red-pot",
+                    "id": "a-l9-pot-1-pot",
                     "type": "pot-color",
                     "color": "red"
                   },
                   {
-                    "id": "a-red-pts",
+                    "id": "a-l9-pot-1-points",
                     "type": "adjust-score",
                     "value": 1
                   },
                   {
-                    "id": "a-red-stk",
+                    "id": "a-l9-pot-1-streak",
                     "type": "increment-streak"
                   }
                 ],
                 "stopAfterMatch": true
               },
               {
-                "id": "r-pot-yellow-fallback",
+                "id": "r-l9-pot-2",
                 "conditions": [
                   {
-                    "id": "c-yellow-rem",
-                    "type": "color-remaining",
-                    "color": "yellow"
+                    "id": "c-l9-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 13
                   }
                 ],
                 "actions": [
                   {
-                    "id": "a-yellow-fb-pot",
+                    "id": "a-l9-pot-2-pot",
                     "type": "pot-color",
                     "color": "yellow"
                   },
                   {
-                    "id": "a-yellow-fb-pts",
+                    "id": "a-l9-pot-2-points",
                     "type": "adjust-score",
                     "value": 1
                   },
                   {
-                    "id": "a-yellow-fb-stk",
+                    "id": "a-l9-pot-2-streak",
                     "type": "increment-streak"
                   }
-                ]
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 12
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l9-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 11
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l9-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 10
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l9-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l9-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l9-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l9-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-9",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-9-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-9-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-9-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l9-pot-9-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-9-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-10",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-10-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-10-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-10-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l9-pot-10-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-10-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-11",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-11-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-11-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-11-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l9-pot-11-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-11-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-12",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-12-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-12-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-12-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l9-pot-12-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-12-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l9-pot-13",
+                "conditions": [
+                  {
+                    "id": "c-l9-pot-13-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 9
+                  },
+                  {
+                    "id": "c-l9-pot-13-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l9-pot-13-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l9-pot-13-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l9-pot-13-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-1",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-1-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-1-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 15
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-1-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-1-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-1-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-2",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-2-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-2-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 14
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-2-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-2-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-2-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-3",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-3-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-3-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 13
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-3-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-3-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-3-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-4",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-4-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-4-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 12
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-4-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-4-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-4-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-5",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-5-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-5-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 11
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-5-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-5-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-5-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-6",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-6-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-6-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 10
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-6-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-6-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-6-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-7",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-7-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-7-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 9
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-7-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-7-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-7-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-8",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-8-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-8-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 8
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-8-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-8-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-8-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-9",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-9-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-9-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 7
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-9-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-9-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-9-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-10",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-10-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-10-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 6
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-10-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-10-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-10-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-11",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-11-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-11-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 5
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-11-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-11-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-11-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-12",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-12-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-12-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 4
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-12-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-12-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-12-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-13",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-13-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-13-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 3
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-13-pot",
+                    "type": "pot-color",
+                    "color": "yellow"
+                  },
+                  {
+                    "id": "a-l10-pot-13-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-13-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
+              },
+              {
+                "id": "r-l10-pot-14",
+                "conditions": [
+                  {
+                    "id": "c-l10-pot-14-level",
+                    "type": "rack-level",
+                    "comparison": "equal",
+                    "value": 10
+                  },
+                  {
+                    "id": "c-l10-pot-14-remaining",
+                    "type": "balls-remaining",
+                    "comparison": "equal",
+                    "value": 2
+                  }
+                ],
+                "actions": [
+                  {
+                    "id": "a-l10-pot-14-pot",
+                    "type": "pot-color",
+                    "color": "red"
+                  },
+                  {
+                    "id": "a-l10-pot-14-points",
+                    "type": "adjust-score",
+                    "value": 1
+                  },
+                  {
+                    "id": "a-l10-pot-14-streak",
+                    "type": "increment-streak"
+                  }
+                ],
+                "stopAfterMatch": true
               }
             ]
           },
