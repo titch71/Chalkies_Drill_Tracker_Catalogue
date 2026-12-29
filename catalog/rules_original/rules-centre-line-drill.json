@@ -314,7 +314,7 @@
         "owner": "titch71",
         "repo": "Chalkies_Drill_Tracker_Catalogue",
         "branch": "main",
-        "path": "catalog/rules/rules-centre-line-drill.json",
+        "path": "catalog/rules_original/rules-centre-line-drill.json",
         "sha": "9988bcfd7ee531d1273357529a746449ba172d4a",
         "version": "chalkies-custom-rules v1",
         "entryIndex": 0,
